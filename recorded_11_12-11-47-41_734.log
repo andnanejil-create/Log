@@ -1,0 +1,1051 @@
+1796989683.307 11634 10675 10675 W usap32  : type=1400 audit(0.0:498498): avc: denied { read } for name="u:object_r:vendor_memfusion_size_prop:s0" dev="tmpfs" ino=483 scontext=u:r:untrusted_app_27:s0:c98,c262,c512,c768 tcontext=u:object_r:vendor_memfusion_size_prop:s0 tclass=file permissive=0 app=com.Kudo.FallGuysKudo
+1796989683.307 11634 10675 10675 W usap32  : type=1400 audit(0.0:498499): avc: denied { read } for name="u:object_r:vendor_memfusion_state_prop:s0" dev="tmpfs" ino=484 scontext=u:r:untrusted_app_27:s0:c98,c262,c512,c768 tcontext=u:object_r:vendor_memfusion_state_prop:s0 tclass=file permissive=0 app=com.Kudo.FallGuysKudo
+1796989683.307 11634 10675 10675 W usap32  : type=1400 audit(0.0:498500): avc: denied { read } for name="u:object_r:vendor_memfusion_tranlog_prop:s0" dev="tmpfs" ino=486 scontext=u:r:untrusted_app_27:s0:c98,c262,c512,c768 tcontext=u:object_r:vendor_memfusion_tranlog_prop:s0 tclass=file permissive=0 app=com.Kudo.FallGuysKudo
+1796989683.307 11634 10675 10675 W usap32  : type=1400 audit(0.0:498501): avc: denied { read } for name="u:object_r:vendor_memfusion_ui_enable_prop:s0" dev="tmpfs" ino=487 scontext=u:r:untrusted_app_27:s0:c98,c262,c512,c768 tcontext=u:object_r:vendor_memfusion_ui_enable_prop:s0 tclass=file permissive=0 app=com.Kudo.FallGuysKudo
+1796989683.311 11634 10675 10675 W usap32  : type=1400 audit(0.0:498502): avc: denied { read } for name="u:object_r:vendor_uxcompaction_enable_prop:s0" dev="tmpfs" ino=738 scontext=u:r:untrusted_app_27:s0:c98,c262,c512,c768 tcontext=u:object_r:vendor_uxcompaction_enable_prop:s0 tclass=file permissive=0 app=com.Kudo.FallGuysKudo
+1796989683.314 11634 10675 10675 I do.FallGuysKudo: Using generational CollectorTypeCMC GC.
+1796989683.328 11634 10675 10675 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+1796989683.343 11634 10675 10675 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 11634; state: DISABLED
+1796989683.346 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.graphics.TranGraphicImpl@2824baa from com.transsion.hubcore.graphics.ITranGraphic
+1796989683.347 11634 10675 10675 D os.SingleLiceFactory: instance successfully. com.transsion.typeface.v1.TypefaceLice@b6c43b7 from android.graphics.IGraphicLice
+1796989683.347 11634 10675 10675 D os.LiceInfo: instance successfully. com.transsion.graphics.GraphicLice@404339b from android.graphics.IGraphicLice
+1796989683.352 11634 10675 10675 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+1796989683.355 11634 10675 10675 D nativeloader: Configuring clns-4 for other apk /data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/base.apk. target_sdk_version=28, uses_libraries=, library_path=/data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/lib/arm:/data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/base.apk!/lib/armeabi-v7a, permitted_path=/data:/mnt/expand:/data/user/0/com.Kudo.FallGuysKudo
+1796989683.355 11634 10675 10675 D nativeloader: Extending system_exposed_libraries: libapuwareapusys.mtk.so:libapuwareapusys_v2.mtk.so:libapuwarexrp.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils.mtk.so:libapuwareutils_v2.mtk.so:libapuwarehmp.mtk.so:libmcv_runtime_usdk.mtk.so:libneuron_graph_delegate.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libarmnn_ndk.mtk.so:libcmdl_ndk.mtk.so:libnir_neon_driver_ndk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libmvpu_runtime_25.mtk.so:libmvpu_runtime_25_pub.mtk.so:libmvpu_engine_25_pub.mtk.so:libmvpu_pattern_25_pub.mtk.so:libmvpuop25_mtk_cv.mtk.so:libmvpuop25_mtk_nn.mtk.so:libmvpu_config.mtk.so:libteeservice_client.trustonic.so
+1796989683.361 11634 10675 10675 D nativeloader: Load libframework-connectivity-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity.jar: ok
+1796989683.363 11634 10675 10675 V GraphicsEnvironment: ANGLE Developer option for 'com.Kudo.FallGuysKudo' set to: 'default'
+1796989683.364 11634 10675 10675 V GraphicsEnvironment: ANGLE GameManagerService for com.Kudo.FallGuysKudo: false
+1796989683.364 11634 10675 10675 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+1796989683.366 11634 10675 10675 I LoadedApk: No resource references to update in package com.transsion.theme.icon
+1796989683.366 11634 10675 10675 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+1796989683.366 11634 10675 10675 D NetworkSecurityConfig: No Network Security Config specified, using platform default
+1796989683.367 11634 10675 10675 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 11634; state: DISABLED
+1796989683.368 11634 10675 10675 D os.SingleLiceFactory: using android.app.IActivityThreadLice$DefaultImpl@1f2fb4d instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from android.app.IActivityThreadLice
+1796989683.369 11634 10675 10675 W do.FallGuysKudo: Monitor::Inflate: Install failed 0x72198640
+1796989683.380 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.app.TranActivityImpl@5d7427c from com.transsion.hubcore.app.ITranActivity
+1796989683.380 11634 10675 10675 D TranActivityAppturboImpl: attach
+1796989683.387 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.appturbo.TranAppturboServiceImpl@ad14705 from com.transsion.hubcore.appturbo.ITranAppturboService
+1796989683.387 11634 10675 10675 D TranAppturboServiceImpl: attach
+1796989683.387 11634 10675 10675 D TranAppturboPolicyImpl: TranAppturboPolicyImpl new
+1796989683.387 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.appturbo.TranAppturboPolicyImpl@19cf35a from com.transsion.hubcore.appturbo.ITranAppturboPolicy
+1796989683.388 11634 10675 10675 D AppTurboPolicyImpl-TranBaseWrapper: TranBaseWrapper new, VERSION: KS-2.0.01KSMOOTH_V20_SUPPORT: false
+1796989683.391 11634 10675 10675 D nativeloader: Load /data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/lib/arm/libmain.so using class loader ns clns-4 (caller=/data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/base.apk): ok
+1796989683.393 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.view.TranViewImpl@395398b from com.transsion.hubcore.view.ITranView
+1796989683.396 11634 10675 10675 D os.SingleLice: instance successfully. com.transsion.dragdrop.v1.DragDropLice@a940a68 from com.transsion.dragdrop.DragDropLiceFactory
+1796989683.396 11634 10675 10675 D os.SingleLiceFactory: instance successfully. com.transsion.dragdrop.v1.DragDropLice@a940a68 from android.view.IViewLice
+1796989683.396 11634 10675 10675 D os.LiceInfo: instance successfully. com.transsion.view.ViewLice@a44e81 from android.view.IViewLice
+1796989683.416 11634 10675 10675 I SurfaceFactory: [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@e1be367
+1796989683.417 11634 10675 10675 W libc    : Access denied finding property "ro.vendor.tgpa_resolution_tuner"
+1796989683.419 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.view.TranSurfaceImpl@9d36514 from com.transsion.hubcore.view.ITranSurface
+1796989683.422 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.internal.TranInternalViewImpl@70b4cb9 from com.transsion.hubcore.internal.ITranInternalView
+1796989683.423 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.freeform.FreeformLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.423 11634 10675 10675 D os.SingleLice: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@2b7d85f from com.transsion.whitenavigation.WhiteNavigationLiceFactory
+1796989683.423 11634 10675 10675 D os.SingleLiceFactory: instance successfully. com.transsion.whitenavigation.v1.WhiteNavigationLice@2b7d85f from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLice: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@4ae42ac from com.transsion.screenshothelper.ScreenShotHelperImplLiceFactory
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: instance successfully. com.transsion.screenshothelper.v1.ScreenShotHelperImplLice@4ae42ac from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.LiceInfo: instance successfully. com.transsion.internal.InternalViewLice@38afb75 from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.424 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.426 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.426 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.427 11634 10675 10675 D ActivityThread: ++ activityComponent:com.Kudo.FallGuysKudo/com.unity3d.player.UnityPlayerActivity counts:1 ALEAK_CLEAR_SUPPORT:true
+1796989683.427 11634 10675 23992 D ActivityThreadLice: received OSMessage 110001
+1796989683.428 11634 10675 23992 D ActivityThreadLice: send OSMessage 110001 to [-1]
+1796989683.430 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.430 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.430 11634 10675 10675 D TranActivityAppturboImpl: onResumeHork
+1796989683.430 11634 10675 10675 D TranAppturboServiceImpl: onResumeHork
+1796989683.430 11634 10675 23992 D OSServiceManager: update local os service os.activity from null to android.os.BinderProxy@81669d6
+1796989683.436 11634 10675 10675 I MSYNC3-VariableRefreshRate: Variable refreshrate is disabled
+1796989683.438 11634 10675 24000 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system/framework/mediatek-framework.jar): ok
+1796989683.438 11634 10675 24000 I PowerHalWrapper: PowerHalWrapper.getInstance
+1796989683.443 11634 10675 10675 W do.FallGuysKudo: Monitor::Inflate: Install failed 0x72143770
+1796989683.444 11634 10675 10675 W libc    : Access denied finding property "ro.vendor.scaler_version"
+1796989683.445 11634 10675 10675 W libc    : Access denied finding property "ro.vendor.scaler_version"
+1796989683.453 11634 10675 10675 D libMEOW : meow new tls: 0xefe70980
+1796989683.453 11634 10675 10675 D libMEOW : meow reload base cfg path: na
+1796989683.453 11634 10675 10675 D libMEOW : meow reload overlay cfg path: na
+1796989683.454 11634 10675 10675 I libMEOW_gift: open /data/performance/gift/arc.ini
+1796989683.454 11634 10675 10675 E QT      : [QT]file does not exist
+1796989683.454 11634 10675 10675 D libMEOW : applied 1 plugins for [com.Kudo.FallGuysKudo]:
+1796989683.454 11634 10675 10675 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0x9c604930
+1796989683.454 11634 10675 10675 D libMEOW : rebuild call chain: 0xefe77890
+1796989683.455 11634 10675 10675 D InputTransport: Create ARC handle: 0xf76fe4d0
+1796989683.458 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.flingmanager.TranFlingManagerImpl@3cbc7b0 from com.transsion.hubcore.flingmanager.ITranFlingManager
+1796989683.459 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.view.TranChoreographerImpl@6bbd629 from com.transsion.hubcore.view.ITranChoreographer
+1796989683.459 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.appturbo.Implement.TranAppturboComponentImpl@5f0ddae from com.transsion.hubcore.appturbo.ITranAppturboComponent
+1796989683.459 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.459 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.459 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.467 11634 10675 10675 D BufferQueueConsumer: [](id:29b300000000,api:0,p:-1,c:10675) connect: controlledByApp=false
+1796989683.469 11634 10675 10675 E FBI     : Can't load library: dlopen failed: library "libmagtsync.so" not found
+1796989683.470 11634 10675 10675 I config_debug: updateDecorCaptionStatus: {1.0 604mcc65535mnc [en_US,fr_FR] ldltr sw360dp w744dp h336dp 480dpi nrml long land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2460, 1080) mAppBounds=Rect(108, 0 - 2340, 1080) mMaxBounds=Rect(0, 0 - 2460, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mMultiWindowMode=normal mMultiWindowId=0 mWindowResiable=6 mInLargeScreen=-1 mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90 mDisplayUniqueId=0} s.2 fontWeightAdjustment=0} fromMultiWindow: true
+1796989683.470 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.470 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.470 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.472 11634 10675 10675 D View    : title:com.Kudo.FallGuysKudo/com.unity3d.player.UnityPlayerActivity
+1796989683.477 11634 10675 10675 D BufferQueueConsumer: [](id:29b300000001,api:0,p:-1,c:10675) connect: controlledByApp=false
+1796989683.479 11634 10675 10675 E SurfaceSyncer: Failed to find sync for id=0
+1796989683.479 11634 10675 10675 D Surface : lockCanvas
+1796989683.486 11634 10675 10675 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_mm
+1796989683.486 11634 10675 10675 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_mm-uncached
+1796989683.486 11634 10675 10675 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_svp_region-aligned
+1796989683.486 11634 10675 10675 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_prot_region
+1796989683.486 11634 10675 10675 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_2d_fr_region
+1796989683.486 11634 10675 10675 I DMABUFHEAPS: Using DMA-BUF heap named: mtk_wfd_region-aligned
+1796989683.490 11634 10675 10675 D BLASTBufferQueue: [VRI[UnityPlayerActivity]#0](f:0,a:1) acquireNextBufferLocked size=2460x1080 mFrameNumber=1 applyTransaction=true mTimestamp=186926902183217(auto) mPendingTransactions.size=0 graphicBufferId=45848775884800 transform=0
+1796989683.503 11634 10675 10675 E SurfaceSyncer: Failed to find sync for id=0
+1796989683.504 11634 10675 10675 D Surface : lockCanvas
+1796989683.547 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.547 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.547 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.548 11634 10675 23999 I Unity   : SystemInfo CPU = ARM64 FP ASIMD AES, Cores = 8, Memory = 7685mb
+1796989683.548 11634 10675 23999 I Unity   : SystemInfo ARM big.LITTLE configuration: 2 big (mask: 0xc0), 6 little (mask: 0x3f)
+1796989683.548 11634 10675 23999 I Unity   : ApplicationInfo com.Kudo.FallGuysKudo version 1.5.0 build 2b7ed6d8-5453-4dec-9769-b1476c1455be
+1796989683.548 11634 10675 23999 I Unity   : Built from '2019.3/release' branch, Version '2019.3.14f1 (2b330bf6d2d8)', Build type 'Release', Scripting Backend 'mono', CPU 'armeabi-v7a', Stripping 'Disabled'
+1796989683.560 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.560 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.560 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.570 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.570 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.570 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.571 11634 10675 10675 I config_debug: updateDecorCaptionStatus: {1.0 604mcc65535mnc [en_US,fr_FR] ldltr sw360dp w744dp h336dp 480dpi nrml long land night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 2460, 1080) mAppBounds=Rect(108, 0 - 2340, 1080) mMaxBounds=Rect(0, 0 - 2460, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mMultiWindowMode=normal mMultiWindowId=0 mWindowResiable=6 mInLargeScreen=-1 mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_90 mDisplayUniqueId=0} s.2 fontWeightAdjustment=0} fromMultiWindow: false
+1796989683.571 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.571 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.571 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.592 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.592 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.593 11634 10675 10675 D Surface : lockCanvas
+1796989683.621 11634 10675 10675 D Surface : lockCanvas
+1796989683.648 11634 10675 23999 D libMEOW : meow new tls: 0xe5f40010
+1796989683.648 11634 10675 23999 D libMEOW : applied 1 plugins for [com.Kudo.FallGuysKudo]:
+1796989683.648 11634 10675 23999 D libMEOW :   plugin 1: [libMEOW_gift.so]: 0x9c604930
+1796989683.648 11634 10675 23999 D libMEOW : rebuild call chain: 0xe5f54d40
+1796989683.670 11634 10675 23999 D Unity   :  GL_EXT_debug_marker GL_ARM_rgba8 GL_ARM_mali_shader_binary GL_OES_depth24 GL_OES_depth_texture GL_OES_depth_texture_cube_map GL_OES_packed_depth_stencil GL_OES_rgb8_rgba8 GL_EXT_read_format_bgra GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_standard_derivatives GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_EGL_image_external_essl3 GL_OES_EGL_sync GL_OES_texture_npot GL_OES_vertex_half_float GL_OES_required_internalformat GL_OES_vertex_array_object GL_OES_mapbuffer GL_EXT_texture_format_BGRA8888 GL_EXT_texture_rg GL_EXT_texture_type_2_10_10_10_REV GL_OES_fbo_render_mipmap GL_OES_element_index_uint GL_EXT_shadow_samplers GL_OES_texture_compression_astc GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_hdr GL_KHR_texture_compression_astc_sliced_3d GL_EXT_texture_compression_astc_decode_mode GL_EXT_texture_compression_astc_decode_mode_rgb9e5 GL_KHR_debug GL_EXT_occlusion_query_boolean GL_EXT_disjoint_timer_query GL_EXT_blend_minmax GL_EXT_discard_framebuffer
+1796989683.670 11634 10675 23999 D Unity   :  GL_OES_get_program_binary GL_OES_texture_3D GL_EXT_texture_storage GL_EXT_multisampled_render_to_texture GL_EXT_multisampled_render_to_texture2 GL_OES_surfaceless_context GL_OES_texture_stencil8 GL_EXT_shader_pixel_local_storage GL_ARM_shader_framebuffer_fetch GL_ARM_shader_framebuffer_fetch_depth_stencil GL_ARM_mali_program_binary GL_EXT_sRGB GL_EXT_sRGB_write_control GL_EXT_texture_sRGB_decode GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_RG8 GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_OES_texture_storage_multisample_2d_array GL_OES_shader_image_atomic GL_EXT_robustness GL_EXT_draw_buffers_indexed GL_OES_draw_buffers_indexed GL_EXT_texture_border_clamp GL_OES_texture_border_clamp GL_EXT_texture_cube_map_array GL_OES_texture_cube_map_array GL_OES_sample_variables GL_OES_sample_shading GL_OES_shader_multisample_interpolation GL_EXT_shader_io_blocks GL_OES_shader_io_blocks GL_EXT_tessellation_shader GL_OES_tessellation_shader GL_EXT_primitive_bounding_box GL_OES_primitive_bounding_
+1796989683.670 11634 10675 23999 D Unity   : box GL_EXT_geometry_shader GL_OES_geometry_shader GL_ANDROID_extension_pack_es31a GL_EXT_gpu_shader5 GL_OES_gpu_shader5 GL_EXT_texture_buffer GL_OES_texture_buffer GL_EXT_copy_image GL_OES_copy_image GL_EXT_shader_non_constant_global_initializers GL_EXT_color_buffer_half_float GL_EXT_unpack_subimage GL_EXT_color_buffer_float GL_EXT_float_blend GL_EXT_YUV_target GL_OVR_multiview GL_OVR_multiview2 GL_OVR_multiview_multisampled_render_to_texture GL_KHR_robustness GL_KHR_robust_buffer_access_behavior GL_EXT_draw_elements_base_vertex GL_OES_draw_elements_base_vertex GL_EXT_protected_textures GL_EXT_buffer_storage GL_EXT_external_buffer GL_EXT_EGL_image_array GL_EXT_texture_filter_anisotropic GL_OES_texture_float_linear GL_ARM_texture_unnormalized_coordinates GL_EXT_shader_framebuffer_fetch
+1796989683.723 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.723 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989683.871 11634 10675 10675 D Surface : lockCanvas
+1796989684.591 11634 10675 23999 W do.FallGuysKudo: Monitor::Inflate: Install failed 0x7271b0f0
+1796989684.598 11634 10675 23999 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+1796989684.598 11634 10675 23999 I MediaRouter: Skip setBluetoothA2dpOn(): types=8388615, isPlaybackActive()=false, BT route=null
+1796989684.633 11634 10675 23999 I mali    : [DebugProp] GPU Debug-Mechanism Disable !
+1796989684.656 11634 10675 23999 D BLASTBufferQueue: [SurfaceView[com.Kudo.FallGuysKudo/com.unity3d.player.UnityPlayerActivity]#1](f:0,a:1) acquireNextBufferLocked size=2460x1080 mFrameNumber=1 applyTransaction=true mTimestamp=186928067634294(auto) mPendingTransactions.size=0 graphicBufferId=45848775884802 transform=7
+1796989684.690 11634 10675 10675 D Surface : lockCanvas
+1796989684.727 11634 10675 24045 W Unity   : Couldn't create a Convex Mesh from source mesh "HammerSpinning_Long" within the maximum polygons limit (256). The partial hull will be used. Consider simplifying your mesh.
+1796989684.727 11634 10675 24045 W Unity   : (Filename:  Line: 95)
+1796989686.799 11634 10675 24045 W Unity   : The referenced script on this Behaviour (Game Object 'Prefab_PS4_Client_Utilities') is missing!
+1796989686.799 11634 10675 24045 W Unity   : (Filename:  Line: 334)
+1796989688.465 11634 10675 23999 E Unity   : -------- GLSL link error:  The number of vertex shader storage blocks (1) is greater than the maximum number allowed (0).
+1796989688.465 11634 10675 23999 E Unity   : (Filename:  Line: 645)
+1796989688.469 11634 10675 23999 E Unity   : -------- GLSL link error:  The number of vertex shader storage blocks (1) is greater than the maximum number allowed (0).
+1796989688.469 11634 10675 23999 E Unity   : (Filename:  Line: 645)
+1796989688.487 11634 10675 23999 E Unity   : -------- GLSL link error:  The number of vertex shader storage blocks (1) is greater than the maximum number allowed (0).
+1796989688.487 11634 10675 23999 E Unity   : (Filename:  Line: 645)
+1796989688.496 11634 10675 23999 E Unity   : -------- GLSL link error:  The number of vertex shader storage blocks (1) is greater than the maximum number allowed (0).
+1796989688.496 11634 10675 23999 E Unity   : (Filename:  Line: 645)
+1796989688.772 11634 10675 23999 I Unity   : [KudoBeanTest] game state: local server + client (offline)
+1796989688.772 11634 10675 23999 I Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989688.782 11634 10675 23999 D nativeloader: Load /data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/lib/arm/libfmodstudio.so using class loader ns clns-4 (caller=/data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/base.apk): ok
+1796989688.812 11634 10675 23999 D nativeloader: Load /data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/lib/arm/libfmod.so using class loader ns clns-4 (caller=/data/app/~~LZzHi6_KLaPfsz-hkB-JLg==/com.Kudo.FallGuysKudo-acLb4DYZ6CiYBceu0MppFA==/base.apk): ok
+1796989688.864 11634 10675 23999 I Unity   : [FMOD] Android: org.fmod.FMOD.init done, checkInit True
+1796989688.864 11634 10675 23999 I Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989688.870 11634 10675 23999 I AAudio  : AAudioStreamBuilder_openStream() called ----------------------------------------
+1796989688.870 11634 10675 23999 I AudioStreamBuilder: rate   =      0, channels  = 0, channelMask = 0, format   = 0, sharing = SH, dir = OUTPUT
+1796989688.870 11634 10675 23999 I AudioStreamBuilder: device =      0, sessionId = -1, perfMode = 12, callback: OFF with frames = 0, error callback: OFF
+1796989688.870 11634 10675 23999 I AudioStreamBuilder: usage  =     14, contentType = 0, inputPreset = 0, allowedCapturePolicy = 0
+1796989688.870 11634 10675 23999 I AudioStreamBuilder: privacy sensitive = false, opPackageName = (null), attributionTag = (null)
+1796989688.871 11634 10675 23999 D do.FallGuysKudo: PlayerBase::PlayerBase()
+1796989688.884 11634 10675 23999 D do.FallGuysKudo: PlayerBase::PlayerBase()
+1796989688.885 11634 10675 23999 D AudioStreamInternal_Client: ~AudioStreamInternal() 0xf752de50 called
+1796989688.885 11634 10675 23999 D AAudioStream: ~AudioStream(s#1) mPlayerBase strongCount = 1
+1796989688.885 11634 10675 23999 D do.FallGuysKudo: PlayerBase::~PlayerBase()
+1796989688.885 11634 10675 23999 D AudioStreamTrack: open(), request notificationFrames = 0, frameCount = 0
+1796989688.885 11634 10675 23999 D AudioTrack: INSP: type=audio,case=1,set=0xbed241f0,stream_type=-1,sample_rate=0,format=0x5,channel_mask=0x3,frame_count=0,flags=0x104,notification_frames=0,session_id=0,transfer_type=3,uid=-1,pid=-1
+1796989688.885 11634 10675 23999 D AudioTrack: INSP: type=audio,case=1,attributes=1,content_type=2,usage=14,source=0,flags=0x0
+1796989688.885 11634 10675 23999 I AudioTrack: set,framecount 0=>0,flags=260,streamtype=-1,name=com.Kudo.FallGuysKudo
+1796989688.885 11634 10675 23999 W AudioTrack: createTrack_l(0): AUDIO_OUTPUT_FLAG_FAST denied by client, not shared buffer and transfer = TRANSFER_SYNC
+1796989688.892 11634 10675 23999 D AudioTrack: createTrack_l(2868): 0xbed241f0, mCblk = 0xf4041000, mLatency = 84, mAfLatency = 42, frameCount = 2052, mSampleRate = 48000, mFlags = 0, mReqFrameCount = 2052, mNotificationFramesAct = 1026
+1796989688.893 11634 10675 23999 D AudioTrack: setVolume(2868): 0xbed241f0, left = 1.000000, right = 1.000000
+1796989688.893 11634 10675 23999 D AudioStreamTrack: open() flags changed from 0x00000104 to 0x00000000
+1796989688.893 11634 10675 23999 D AudioStreamTrack: open() perfMode changed from 12 to 10
+1796989688.894 11634 10675 23999 D AAudioStream: setState(s#2) from 0 to 2
+1796989688.895 11634 10675 23999 I AAudio  : AAudioStreamBuilder_openStream() returns 0 = AAUDIO_OK for s#2 ----------------
+1796989688.895 11634 10675 23999 D AAudio  : AAudioStream_close(s#2) called ---------------
+1796989688.895 11634 10675 23999 D AAudioStream: setState(s#2) from 2 to 11
+1796989688.895 11634 10675 23999 D AudioTrack: stop(2868): 0xbed241f0, prior state:STATE_STOPPED
+1796989688.895 11634 10675 23999 D AudioTrack: ~AudioTrack(2868): 0xbed241f0
+1796989688.895 11634 10675 23999 D AudioTrack: stop(2868): 0xbed241f0, prior state:STATE_STOPPED
+1796989688.896 11634 10675 23999 D AAudioStream: setState(s#2) from 11 to 12
+1796989688.896 11634 10675 23999 D AAudioStream: ~AudioStream(s#2) mPlayerBase strongCount = 2
+1796989688.896 11634 10675 23999 D AAudio  : AAudioStream_close(s#2) returned 0 ---------
+1796989688.896 11634 10675 23999 I AAudio  : AAudioStreamBuilder_openStream() called ----------------------------------------
+1796989688.896 11634 10675 23999 I AudioStreamBuilder: rate   =      0, channels  = 0, channelMask = 0, format   = 0, sharing = SH, dir = OUTPUT
+1796989688.896 11634 10675 23999 I AudioStreamBuilder: device =      0, sessionId = -1, perfMode = 12, callback: ON with frames = 0, error callback: ON
+1796989688.896 11634 10675 23999 I AudioStreamBuilder: usage  =     14, contentType = 0, inputPreset = 0, allowedCapturePolicy = 0
+1796989688.896 11634 10675 23999 I AudioStreamBuilder: privacy sensitive = false, opPackageName = (null), attributionTag = (null)
+1796989688.896 11634 10675 23999 D do.FallGuysKudo: PlayerBase::PlayerBase()
+1796989688.905 11634 10675 23999 D do.FallGuysKudo: PlayerBase::PlayerBase()
+1796989688.905 11634 10675 23999 D AudioStreamInternal_Client: ~AudioStreamInternal() 0xf752de50 called
+1796989688.905 11634 10675 23999 D AAudioStream: ~AudioStream(s#3) mPlayerBase strongCount = 1
+1796989688.905 11634 10675 23999 D do.FallGuysKudo: PlayerBase::~PlayerBase()
+1796989688.905 11634 10675 23999 D AudioStreamTrack: open(), request notificationFrames = -8, frameCount = 0
+1796989688.905 11634 10675 23999 D AudioTrack: INSP: type=audio,case=1,set=0xbed241f0,stream_type=-1,sample_rate=0,format=0x5,channel_mask=0x3,frame_count=0,flags=0x104,notification_frames=-8,session_id=0,transfer_type=1,uid=-1,pid=-1
+1796989688.905 11634 10675 23999 D AudioTrack: INSP: type=audio,case=1,attributes=1,content_type=2,usage=14,source=0,flags=0x0
+1796989688.905 11634 10675 23999 I AudioTrack: set,framecount 0=>0,flags=260,streamtype=-1,name=com.Kudo.FallGuysKudo
+1796989688.911 11634 10675 23999 I AudioTrack: createTrack_l(2868): AUDIO_OUTPUT_FLAG_FAST successful; frameCount 0 -> 2048
+1796989688.911 11634 10675 23999 D AudioTrack: createTrack_l(2869): 0xbed241f0, mCblk = 0xf4045000, mLatency = 84, mAfLatency = 42, frameCount = 2048, mSampleRate = 48000, mFlags = 0x4, mReqFrameCount = 2048, mNotificationFramesAct = 256
+1796989688.911 11634 10675 23999 D AudioTrack: setVolume(2869): 0xbed241f0, left = 1.000000, right = 1.000000
+1796989688.911 11634 10675 23999 D AudioStreamTrack: open() flags changed from 0x00000104 to 0x00000004
+1796989688.911 11634 10675 23999 D AAudioStream: setState(s#4) from 0 to 2
+1796989688.913 11634 10675 23999 I AAudio  : AAudioStreamBuilder_openStream() returns 0 = AAUDIO_OK for s#4 ----------------
+1796989688.914 11634 10675 23999 D AAudio  : AAudioStream_requestStart(s#4) called --------------
+1796989688.914 11634 10675 23999 D AAudioStream: setState(s#4) from 2 to 3
+1796989688.914 11634 10675 23999 D AudioTrack: start(2869): 0xbed241f0, prior state:STATE_STOPPED
+1796989688.924 11634 10675 23999 D AAudio  : AAudioStream_requestStart(s#4) returned 0 ---------
+1796989688.924 11634 10675 24056 D AudioStreamTrack: onAudioDeviceUpdate() audioIo 29 devId 3 => 3
+1796989688.928 11634 10675 10675 D MediaRouter: onRestoreRoute() : route=RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+1796989688.928 11634 10675 10675 V MediaRouter: Selecting route: RouteInfo{ name=Phone, description=null, status=null, category=RouteCategory{ name=System types=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO  groupable=false }, supportedTypes=ROUTE_TYPE_LIVE_AUDIO ROUTE_TYPE_LIVE_VIDEO , presentationDisplay=null }
+1796989688.966 11634 10675 24057 D AAudioStream: setState(s#4) from 3 to 4
+1796989689.027 11634 10675 23999 I Unity   : [KudoBeanTest] FMOD up, Master banks loaded
+1796989689.027 11634 10675 23999 I Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989689.108 11634 10675 23999 I Unity   : [KudoBeanTest] AudioManager created with Assets/MonoBehaviour/AudioKeys.asset (the  scene's one goes with that scene)
+1796989689.108 11634 10675 23999 I Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989689.853 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989689.854 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989689.856 11634 10675 23999 I Unity   : [KudoPlayerBoot] Init skipped: offline game, to the main menu
+1796989689.856 11634 10675 23999 I Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989690.825 11634 10675 23999 I Unity   : [KudoGraphics] phone: the bots think every 2nd physics step, race bots every 3rd
+1796989690.832 11634 10675 23999 I Unity   : [KudoGraphics] LOW: quality Low, 1640x720 (screen 2460x1080), TwoBones, a frame catches up 3 physics step(s) at most
+1796989691.712 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989691.712 11634 10675 10675 D os.SingleLiceFactory: using com.android.internal.IInternalViewLice$DefaultImpl@14638fe instead of com.transsion.activityembedding.ActivityEmbeddingLiceFactory  from com.android.internal.IInternalViewLice
+1796989691.728 11634 10675 24025 E Unity   : Curl error 6: Could not resolve host: config.uca.cloud.unity3d.com
+1796989691.728 11634 10675 24025 E Unity   : (Filename:  Line: 813)
+1796989691.916 11634 10675 23999 I Unity   : [KudoUI] the scene's event system TempEvent is off (the session's is on)
+1796989693.585 11634 10675 23999 I Unity   : [KudoUI] Client_UI_Canvas up: 16 UI prefabs, 12883 CMS strings, in-round HUD
+1796989693.592 11634 10675 23999 I Unity   : [KudoFrontEnd] main menu
+1796989693.686 11634 10675 23999 I Unity   : [KudoGraphics] MainMenu: 4 post effect(s) off, post AA off on 1 camera(s), 5 level renderer(s) no longer cast shadows
+1796989693.707 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989693.707 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989693.707 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989693.707 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989693.708 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989693.708 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989693.708 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989693.708 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989693.708 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989693.708 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.290 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.290 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.290 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.290 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.290 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.290 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.291 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.291 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.297 11634 10675 24021 E Unity   : Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+1796989694.297 11634 10675 24021 E Unity   : (Filename:  Line: 813)
+1796989694.378 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.378 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.378 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.378 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.378 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.378 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.378 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.378 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.378 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.378 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.379 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.379 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.379 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.379 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.379 11634 10675 23999 W Unity   : <color=#0099bc><b>DOTWEEN ► </b></color>Tween startup failed (NULL target/property - ): the tween will now be killed ►
+1796989694.379 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989694.431 11634 10675 24012 E Unity   : Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+1796989694.431 11634 10675 24012 E Unity   : (Filename:  Line: 813)
+1796989695.507 11634 10675 10675 D os.LiceInfo: instance successfully. com.transsion.message.bank.v1.MessageBankLice@15a2c22 from com.transsion.message.bank.IMessageBankLice
+1796989695.518 11634 10675 10675 D TranClassInfo: instance successfully. com.transsion.hubcore.internal.policy.TranDecorViewImpl@3f2ab0f from com.transsion.hubcore.internal.policy.ITranDecorView
+1796989696.426 11634 10675 24021 E Unity   : Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+1796989696.426 11634 10675 24021 E Unity   : (Filename:  Line: 813)
+1796989701.739 11634 10675 23999 I Unity   : [KudoGraphics] perf (LOW, MainMenu): 44 fps, slowest frame 7118 ms, 1.0 physics step(s) a frame, 0 bot(s), 0.0 bot animation(s) stepped a frame; ms a frame: physics-step scripts 0.0, physics 0.2, Update 0.4, animators 0.5, LateUpdate 0.1 (bot animations 0.0), drawing + waiting 17.1
+1796989702.322 11634 10675 23999 I Unity   : [CATAPULT] Attempting login
+1796989702.334 11634 10675 23999 I Unity   : [CATAPULT] Login Succeeded
+1796989702.339 11634 10675 23999 I Unity   : Disabaling parties
+1796989702.350 11634 10675 23999 I Unity   : Setting party state to not ready
+1796989708.155 11634 10675 10675 W FinalizerDaemon: type=1400 audit(0.0:498536): avc: denied { getopt } for path="/dev/socket/usap_pool_secondary" scontext=u:r:untrusted_app_27:s0:c98,c262,c512,c768 tcontext=u:r:zygote:s0 tclass=unix_stream_socket permissive=0 app=com.Kudo.FallGuysKudo
+1796989709.447 11634 10675 23999 I Unity   : [KudoPlayMenu] play with 60 bot(s), difficulty 1, rounds AUTO, maps: knockout_gatecrash, random, random, random, random, final random
+1796989710.236 11634 10675 23999 W Unity   : [FMOD] Please add an 'FMOD Studio Listener' component to your a camera in the scene for correct 3D positioning of sounds.
+1796989710.236 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989711.747 11634 10675 23999 I Unity   : [KudoGraphics] perf (LOW, MainMenu): 58 fps, slowest frame 215 ms, 1.0 physics step(s) a frame, 0 bot(s), 0.0 bot animation(s) stepped a frame; ms a frame: physics-step scripts 0.0, physics 0.1, Update 0.8, animators 0.6, LateUpdate 0.1 (bot animations 0.0), drawing + waiting 15.8
+1796989712.681 11634 10675 23999 I Unity   : [KudoFrontEnd] matched: 61 player(s) (you + 60 bot(s))
+1796989713.186 11634 10675 23999 I Unity   : [show] round 1: knockout_gatecrash (picked in the Play menu)
+1796989713.186 11634 10675 23999 I Unity   : [show] new show for 61 bean(s): round 1 = knockout_gatecrash
+1796989713.190 11634 10675 23999 I Unity   : [KudoShowFlow] round 1: knockout_gatecrash (FallGuy_ChompChomp_01), 60 bot(s)
+1796989713.298 11634 10675 23999 I Unity   : [ScreenManager] Current screen is now Prefab_UI_Loading_Game(Clone)
+1796989714.998 11634 10675 23999 I Unity   : CameraDirector set to LevelCameras_ChompChomp
+1796989715.143 11634 10675 23999 I Unity   : [KudoBeanTest] scene FallGuy_ChompChomp_01
+1796989715.147 11634 10675 23999 I Unity   : [KudoBeanTest] 16 character VFX pools referenced (Init.unity's job in the game)
+1796989715.156 11634 10675 23999 I Unity   : [KudoBeanTest] 60 starting positions, using 'SP_StartingPositions (1)' at (-2.7, 257.8, -69.1)
+1796989715.159 11634 10675 23999 I Unity   : [KudoBeanTest] camera: level CameraDirector (FG close camera)
+1796989715.250 11634 10675 23999 I Unity   : [KudoBeanTest] bean maxDepenetrationVelocity 1E+32 -> 100 (S1 local player)
+1796989715.251 11634 10675 23999 I Unity   : [KudoBeanTest] bean spawned at (-2.7, 257.8, -69.1)
+1796989715.255 11634 10675 23999 I Unity   : [CameraDirector].UseCloseShot, current camera target type is Close
+1796989715.394 11634 10675 23999 I Unity   : [KudoBeanTest] level audio: Race music started, crowd started
+1796989715.497 11634 10675 23999 I Unity   : [KudoBots] bot-to-bot non-trigger collider ignores active
+1796989716.012 11634 10675 23999 I Unity   : [KudoBots] 60 bot(s) in round knockout_gatecrash
+1796989716.015 11634 10675 23999 I Unity   : [ScreenManager] Destroying Prefab_UI_Loading_Game(Clone) in 1 seconds.
+1796989716.033 11634 10675 23999 I Unity   : [KudoBeanTest] intro cameras (10.0 s)
+1796989716.053 11634 10675 23999 I Unity   : [CameraDirector].UseIntroCameras, current camera target type is Close
+1796989716.215 11634 10675 23999 I Unity   : [race] beans are on layer 9; mask from Unity's collision table; the map ignores: TransparentFX, Water, UI, ClientPlayer, CameraCollider, RagDollArm, BackgroundUI, PlayerIgnore, PostProcess, CarriedObject, PlayerUI
+1796989716.235 11634 10675 23999 I Unity   : [race] mapping the course: (-44.7, 229.6, -73.0) .. (27.3, 277.3, 228.5), 48x201 spots of 0.5 m, 37 moving obstacle collider(s), 2 bumper(s), 1 finish zone(s)
+1796989716.271 11634 10675 23999 I Unity   : [KudoBots] the beans stand frozen until GO (no physics)
+1796989716.460 11634 10675 23999 W Unity   : FallGuyVFXController.GetObjectPoolInstances: _gravityBodyTrailVFXPool is null.
+1796989716.460 11634 10675 23999 W Unity   : (Filename: ./Runtime/Export/Debug/Debug.bindings.h Line: 35)
+1796989716.494 11634 10675 23999 I Unity   : [round] level has 1 finish zone collider(s), 0 elimination volume(s), 1 respawn volume(s)
+1796989716.530 11634 10675 23999 I Unity   : [KudoBeanTest] round phase: waiting
+1796989716.540 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-2.7, 257.8, -69.1) vel (0.0, -0.7, 0.0) grounded False fps 4
+1796989717.152 11634 10675 23999 I Unity   : [KudoGraphics] FallGuy_ChompChomp_01: 5 post effect(s) off, post AA off on 1 camera(s), 223 level renderer(s) no longer cast shadows
+1796989717.152 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.InAir, Jostle.Active
+1796989717.880 11634 10675 23999 I AAudio  : AAudioStreamBuilder_openStream() called ----------------------------------------
+1796989717.880 11634 10675 23999 I AudioStreamBuilder: rate   =      0, channels  = 0, channelMask = 0, format   = 0, sharing = SH, dir = OUTPUT
+1796989717.880 11634 10675 23999 I AudioStreamBuilder: device =      0, sessionId = -1, perfMode = 12, callback: OFF with frames = 0, error callback: OFF
+1796989717.880 11634 10675 23999 I AudioStreamBuilder: usage  =     14, contentType = 0, inputPreset = 0, allowedCapturePolicy = 0
+1796989717.880 11634 10675 23999 I AudioStreamBuilder: privacy sensitive = false, opPackageName = (null), attributionTag = (null)
+1796989717.880 11634 10675 23999 D do.FallGuysKudo: PlayerBase::PlayerBase()
+1796989717.896 11634 10675 23999 D do.FallGuysKudo: PlayerBase::PlayerBase()
+1796989717.897 11634 10675 23999 D AudioStreamInternal_Client: ~AudioStreamInternal() 0x7a86f710 called
+1796989717.897 11634 10675 23999 D AAudioStream: ~AudioStream(s#5) mPlayerBase strongCount = 1
+1796989717.897 11634 10675 23999 D do.FallGuysKudo: PlayerBase::~PlayerBase()
+1796989717.897 11634 10675 23999 D AudioStreamTrack: open(), request notificationFrames = 0, frameCount = 0
+1796989717.897 11634 10675 23999 D AudioTrack: INSP: type=audio,case=1,set=0x82d481e0,stream_type=-1,sample_rate=0,format=0x5,channel_mask=0x3,frame_count=0,flags=0x104,notification_frames=0,session_id=0,transfer_type=3,uid=-1,pid=-1
+1796989717.897 11634 10675 23999 D AudioTrack: INSP: type=audio,case=1,attributes=1,content_type=2,usage=14,source=0,flags=0x0
+1796989717.897 11634 10675 23999 I AudioTrack: set,framecount 0=>0,flags=260,streamtype=-1,name=com.Kudo.FallGuysKudo
+1796989717.897 11634 10675 23999 W AudioTrack: createTrack_l(2058475332): AUDIO_OUTPUT_FLAG_FAST denied by client, not shared buffer and transfer = TRANSFER_SYNC
+1796989717.904 11634 10675 23999 D AudioTrack: createTrack_l(2870): 0x82d481e0, mCblk = 0xe40c2100, mLatency = 84, mAfLatency = 42, frameCount = 2052, mSampleRate = 48000, mFlags = 0, mReqFrameCount = 2052, mNotificationFramesAct = 1026
+1796989717.905 11634 10675 23999 D AudioTrack: setVolume(2870): 0x82d481e0, left = 1.000000, right = 1.000000
+1796989717.905 11634 10675 23999 D AudioStreamTrack: open() flags changed from 0x00000104 to 0x00000000
+1796989717.905 11634 10675 23999 D AudioStreamTrack: open() perfMode changed from 12 to 10
+1796989717.905 11634 10675 23999 D AAudioStream: setState(s#6) from 0 to 2
+1796989717.907 11634 10675 23999 I AAudio  : AAudioStreamBuilder_openStream() returns 0 = AAUDIO_OK for s#6 ----------------
+1796989717.908 11634 10675 23999 D AAudio  : AAudioStream_close(s#6) called ---------------
+1796989717.908 11634 10675 23999 D AAudioStream: setState(s#6) from 2 to 11
+1796989717.908 11634 10675 23999 D AudioTrack: stop(2870): 0x82d481e0, prior state:STATE_STOPPED
+1796989717.908 11634 10675 23999 D AudioTrack: ~AudioTrack(2870): 0x82d481e0
+1796989717.908 11634 10675 23999 D AudioTrack: stop(2870): 0x82d481e0, prior state:STATE_STOPPED
+1796989717.909 11634 10675 23999 D AAudioStream: setState(s#6) from 11 to 12
+1796989717.909 11634 10675 23999 D AAudioStream: ~AudioStream(s#6) mPlayerBase strongCount = 2
+1796989717.909 11634 10675 23999 D AAudio  : AAudioStream_close(s#6) returned 0 ---------
+1796989717.931 11634 10675 23999 I Unity   : [KudoBeanTest] audio: 2 channels playing (1 real), music STOPPED 0.0s
+1796989717.931 11634 10675 23999 I Unity   :   output AAUDIO, driver 0 of 1 'Android audio output', 24000 Hz STEREO, core master vol 1.00 mute False
+1796989717.931 11634 10675 23999 I Unity   :   studio master bus vol 1.00 (final 1.00) mute False paused False
+1796989717.931 11634 10675 23999 I Unity   :   1 listener(s), #0 at (-2.7, 257.8, -69.1), 1 StudioListener component(s)
+1796989717.931 11634 10675 23999 I Unity   :   params GP_MIX_Master=1.00/1.00 GP_MIX_MUSIC=1.00/1.00 GP_MIX_SFX=1.00/1.00 GP_MIX_Pause=0.00/0.00 GP_MIX_RealTime=0.00/0.00 GP_MUS_Ingame_Message=0.00/0.00 GP_Foley_Idle=0.00/0.00
+1796989717.931 11634 10675 23999 I Unity   :   music: event:/FallGuys/Music/MUS_InGame/MUS_InGame_Round/MUS_InGame_Round_Race STOPPED at 0.0s, 3D False, samples LOADED, vol 1.00 (final 1.00), paused False, virtual False
+1796989717.931 11634 10675 23999 I Unity   :   crowd: event:/FallGuys/Ambiences/AMB_Generic/AMB_Gen_Crowd_LP PLAYING at 1.3s, 3D False, samples LOADED, vol 1.00 (final 1.00), paused False, virtual False
+1796989717.931 11634 10675 23999 I Unity   :   7 banks: FallGuys/Master.strings(LOADED/LOADED,0ev) FallGuys/Master(LOADED/LOADED,0ev) FallGuys/SFX/SFX_Objects/BNK_SFX_OBJ_SlidingDoor(LOADED/LOADED,2ev) FallGuys/SFX/SFX_Objects/BNK_SFX_OBJ
+1796989718.138 11634 10675 23999 I Unity   : [race] course scanned in 1.9 s (168 ms of work): 6779 standing spots, 220 in the finish zone, 0 skipped as deadly; working out the way to the finish...
+1796989718.432 11634 10675 24293 I Unity   : [race] the way is ready -340282300000000000000000000000000000000.0 s from GO
+1796989718.433 11634 10675 24293 W do.FallGuysKudo: mono_thread_internal_set_priority: unknown policy 1073741824
+1796989718.455 11634 10675 23999 I Unity   : [race] moving walls/doors across the course 197.1 m along it (floor y 239.9): 3 moving part(s), e.g. 'ENV_Door04_MO (1)/COL_Door04_MO'
+1796989718.455 11634 10675 23999 I Unity   : [race] moving walls/doors across the course 124.4 m along it (floor y 253.4): 5 moving part(s), e.g. 'ENV_Door03_MO/COL_Door03_MO'
+1796989718.455 11634 10675 23999 I Unity   : [race] moving walls/doors across the course 76.5 m along it (floor y 257.4): 8 moving part(s), e.g. 'ENV_Door02_MO/COL_Door02_MO'
+1796989718.455 11634 10675 23999 I Unity   : [race] moving walls/doors across the course 40.5 m along it (floor y 257.4): 4 moving part(s), e.g. 'ENV_Door01_MO/COL_Door01_MO'
+1796989718.455 11634 10675 23999 I Unity   : [race] moving walls/doors across the course 7.5 m along it (floor y 257.4): 4 moving part(s), e.g. 'ENV_Door01_MO (1)/COL_Door01_MO'
+1796989718.456 11634 10675 23999 I Unity   : [race] moving walls/doors across the course -25.5 m along it (floor y 257.4): 3 moving part(s), e.g. 'ENV_Door05_MO/COL_Door05_MO'
+1796989718.456 11634 10675 23999 I Unity   : [race] 37 moving thing(s) looked at for sliding walls, 6 wall line(s) found
+1796989719.262 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-2.7, 257.8, -69.1) vel (0.0, 0.0, 0.0) grounded False fps 44
+1796989720.158 11634 10675 24293 I Unity   : [race] 4 more variant(s) of the way worked out (1541 ms), so the bots spread over different lines
+1796989720.158 11634 10675 24293 W do.FallGuysKudo: mono_thread_internal_set_priority: unknown policy 1073741824
+1796989721.268 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-2.7, 257.8, -69.1) vel (0.0, 0.0, 0.0) grounded False fps 56
+1796989721.289 11634 10675 23999 I Unity   : [bots] perf: 60 bot(s), bot brains 1.83 ms per physics step, server ~38 physics steps/s, 0 rays/s, race bots think every 18 steps (big lobby)
+1796989721.760 11634 10675 23999 I Unity   : [KudoGraphics] perf (LOW, FallGuy_ChompChomp_01): 38 fps, slowest frame 1936 ms, 1.2 physics step(s) a frame, 60 bot(s), 2.8 bot animation(s) stepped a frame; ms a frame: physics-step scripts 2.8, physics 1.0, Update 1.3, animators 1.0, LateUpdate 1.4 (bot animations 0.6), drawing + waiting 18.8
+1796989723.264 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-2.7, 257.8, -69.1) vel (0.0, 0.0, 0.0) grounded False fps 60
+1796989725.270 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-2.7, 257.8, -69.1) vel (0.0, 0.0, 0.0) grounded False fps 60
+1796989726.300 11634 10675 23999 I Unity   : [bots] perf: 60 bot(s), bot brains 0.91 ms per physics step, server ~60 physics steps/s, 0 rays/s, race bots think every 18 steps (big lobby)
+1796989726.417 11634 10675 24021 E Unity   : Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+1796989726.417 11634 10675 24021 E Unity   : (Filename:  Line: 813)
+1796989727.224 11634 10675 23999 I Unity   : [CameraDirector].UseCloseShot, current camera target type is Intro
+1796989727.224 11634 10675 23999 I Unity   : [KudoBeanTest] intro cameras done
+1796989727.250 11634 10675 23999 I Unity   : [race] the way was worked out before the round started (during the intro)
+1796989727.270 11634 10675 23999 I Unity   : [KudoRound] knockout_gatecrash (race): 61 player(s), 43 qualification spot(s) (70%), race rules
+1796989727.311 11634 10675 23999 I Unity   : [KudoBeanTest] round: 0 scene objects possessed, 0 spawned, 0 NAS errors; countdown 3s, round 100s
+1796989727.419 11634 10675 23999 I Unity   : [race] way to the finish worked out: 6735 of 6779 spots have a way (99%), from the start it's 435 (cost, ~metres), furthest 472
+1796989727.421 11634 10675 23999 I Unity   : [race] along the course (metres from the start: spots, with a way on, their heights):
+1796989727.421 11634 10675 23999 I Unity   :      -10:   228 spots,   228 with a way (y 257.4..265.4)
+1796989727.421 11634 10675 23999 I Unity   :        0:   228 spots,   228 with a way (y 257.4..264.7)
+1796989727.421 11634 10675 23999 I Unity   :       10:   279 spots,   279 with a way (y 257.4..269.1)
+1796989727.421 11634 10675 23999 I Unity   :       20:   282 spots,   280 with a way (y 257.4..269.1)
+1796989727.421 11634 10675 23999 I Unity   :       30:   240 spots,   240 with a way (y 257.4..270.4)
+1796989727.421 11634 10675 23999 I Unity   :       40:   280 spots,   280 with a way (y 257.4..270.4)
+1796989727.421 11634 10675 23999 I Unity   :       50:   280 spots,   280 with a way (y 257.4..269.1)
+1796989727.421 11634 10675 23999 I Unity   :       60:   240 spots,   240 with a way (y 257.4..269.1)
+1796989727.421 11634 10675 23999 I Unity   :       70:   277 spots,   277 with a way (y 257.4..270.4)
+1796989727.421 11634 10675 23999 I Unity   :       80:   280 spots,   280 with a way (y 257.4..269.1)
+1796989727.421 11634 10675 23999 I Unity   :       90:   241 spots,   240 with a way (y 257.4..269.1)
+1796989727.421 11634 10675 23999 I Unity   :      100:   277 spots,   277 with a way (y 257.4..270.4)
+1796989727.421 11634 10675 23999 I Unity   :      110:   304 spots,   290 with a way (y 257.4..278.0)
+1796989727.421 11634 10675 23999 I Unity   :      120:   263 spots,   257 with a way (y 257.4..278.0)
+1796989727.421 11634 10675 23999 I Unity   :      130:   310 spots,   310 with a way (y 257.4..278.0)
+1796989727.421 11634 10675 23999 I Unity   :      140:   270 spots,   269 with a way (y 255.2..278.0)
+1796989727.421 11634 10675 23999 I Unity   :      150:   254 spots,
+1796989727.426 11634 10675 23999 I Unity   : [race] the way from the start: 287 m, 0 step(s) up, 1 hole(s) to jump, 0 big drop(s)
+1796989727.426 11634 10675 23999 I Unity   :       270 m: jump a 8.1 m hole (-0.24 m) from (-5.0,240.1,190.3) to (-2.0,239.9,197.8)
+1796989727.426 11634 10675 23999 I Unity   :       under the middle of it (-3.5,194.1): 'Checkpoint_Manager' L0 k0 trigger y232.49 n1.0
+1796989727.434 11634 10675 23999 I Unity   : [bots] bot 2: controller on 'Bot 1 meteorite', motor agent on 'MotorAgent'
+1796989727.434 11634 10675 23999 I Unity   : [bots] bot 2: race (our course map)
+1796989727.498 11634 10675 23999 I Unity   : [nav] the game's jump: 15.0 m/s up, gravity 45.0 m/s², so a jump tops out 2.50 m up after 0.33 s; running 9.5 m/s, carrying 8.0 m/s; a dive in the air: force 7.0 at 60 deg (on the ground 16.5 at 50 deg)
+1796989727.500 11634 10675 23999 I Unity   : [bots] bot 3: controller on 'Bot 2 TaterPerson3', motor agent on 'MotorAgent'
+1796989727.500 11634 10675 23999 I Unity   : [bots] bot 3: race (our course map)
+1796989727.500 11634 10675 23999 I Unity   : [bots] bot 4: controller on 'Bot 3 BurgerKid37', motor agent on 'MotorAgent'
+1796989727.500 11634 10675 23999 I Unity   : [bots] bot 4: race (our course map)
+1796989727.500 11634 10675 23999 I Unity   : [bots] bot 5: controller on 'Bot 4 noodleboi', motor agent on 'MotorAgent'
+1796989727.500 11634 10675 23999 I Unity   : [bots] bot 5: race (our course map)
+1796989727.502 11634 10675 23999 I Unity   : [bots] bot 6: controller on 'Bot 5 xXEpicJumperXx', motor agent on 'MotorAgent'
+1796989727.502 11634 10675 23999 I Unity   : [bots] bot 6: race (our course map)
+1796989727.502 11634 10675 23999 I Unity   : [bots] bot 7: controller on 'Bot 6 Never Pink Robot', motor agent on 'MotorAgent'
+1796989727.502 11634 10675 23999 I Unity   : [bots] bot 7: race (our course map)
+1796989727.502 11634 10675 23999 I Unity   : [bots] bot 8: controller on 'Bot 7 Fall Guy 5580', motor agent on 'MotorAgent'
+1796989727.502 11634 10675 23999 I Unity   : [bots] bot 8: race (our course map)
+1796989727.503 11634 10675 23999 I Unity   : [bots] bot 9: controller on 'Bot 8 ToadMo', motor agent on 'MotorAgent'
+1796989727.503 11634 10675 23999 I Unity   : [bots] bot 9: race (our course map)
+1796989727.503 11634 10675 23999 I Unity   : [bots] bot 10: controller on 'Bot 9 Hungry Spicy Sergeant', motor agent on 'MotorAgent'
+1796989727.503 11634 10675 23999 I Unity   : [bots] bot 10: race (our course map)
+1796989727.503 11634 10675 23999 I Unity   : [bots] bot 11: controller on 'Bot 10 Undefeated Racing Goober', motor agent on 'MotorAgent'
+1796989727.503 11634 10675 23999 I Unity   : [bots] bot 11: race (our course map)
+1796989727.507 11634 10675 23999 I Unity   : [bots] bot 12: controller on 'Bot 11 Funky Stripy Rhino', motor agent on 'MotorAgent'
+1796989727.507 11634 10675 23999 I Unity   : [bots] bot 12: race (our course map)
+1796989727.508 11634 10675 23999 I Unity   : [bots] bot 13: controller on 'Bot 12 notPing', motor agent on 'MotorAgent'
+1796989727.508 11634 10675 23999 I Unity   : [bots] bot 13: race (our course map)
+1796989727.508 11634 10675 23999 I Unity   : [bots] bot 14: controller on 'Bot 13 Wonky Smoky Mole', motor agent on 'MotorAgent'
+1796989727.508 11634 10675 23999 I Unity   : [bots] bot 14: race (our course map)
+1796989727.508 11634 10675 23999 I Unity   : [bots] bot 15: controller on 'Bot 14 Fantastic Teal Yak', motor agent on 'MotorAgent'
+1796989727.508 11634 10675 23999 I Unity   : [bots] bot 15: race (our course map)
+1796989727.509 11634 10675 23999 I Unity   : [bots] bot 16: controller on 'Bot 15 Silly Sliding Jester', motor agent on 'MotorAgent'
+1796989727.509 11634 10675 23999 I Unity   : [bots] bot 16: race (our course map)
+1796989727.509 11634 10675 23999 I Unity   : [bots] bot 17: controller on 'Bot 16 Shiny Crunching Ogre', motor agent on 'MotorAgent'
+1796989727.509 11634 10675 23999 I Unity   : [bots] bot 17: race (our course map)
+1796989727.509 11634 10675 23999 I Unity   : [bots] bot 18: controller on 'Bot 17 Fall Guy 9424', motor agent on 'MotorAgent'
+1796989727.509 11634 10675 23999 I Unity   : [bots] bot 18: race (our course map)
+1796989727.509 11634 10675 23999 I Unity   : [bots] bot 19: controller on 'Bot 18 JellyLegs', motor agent on 'MotorAgent'
+1796989727.509 11634 10675 23999 I Unity   : [bots] bot 19: race (our course map)
+1796989727.510 11634 10675 23999 I Unity   : [bots] bot 20: controller on 'Bot 19 Gallant Grabbing Zebra', motor agent on 'MotorAgent'
+1796989727.510 11634 10675 23999 I Unity   : [bots] bot 20: race (our course map)
+1796989727.510 11634 10675 23999 I Unity   : [bots] bot 21: controller on 'Bot 20 ChloeH98', motor agent on 'MotorAgent'
+1796989727.510 11634 10675 23999 I Unity   : [bots] bot 21: race (our course map)
+1796989727.514 11634 10675 23999 I Unity   : [bots] bot 22: controller on 'Bot 21 Fall Guy 7609', motor agent on 'MotorAgent'
+1796989727.514 11634 10675 23999 I Unity   : [bots] bot 22: race (our course map)
+1796989727.514 11634 10675 23999 I Unity   : [bots] bot 23: controller on 'Bot 22 Fall Guy 3187', motor agent on 'MotorAgent'
+1796989727.514 11634 10675 23999 I Unity   : [bots] bot 23: race (our course map)
+1796989727.514 11634 10675 23999 I Unity   : [bots] bot 24: controller on 'Bot 23 COMBO_47', motor agent on 'MotorAgent'
+1796989727.514 11634 10675 23999 I Unity   : [bots] bot 24: race (our course map)
+1796989727.515 11634 10675 23999 I Unity   : [bots] bot 25: controller on 'Bot 24 turbottv97', motor agent on 'MotorAgent'
+1796989727.515 11634 10675 23999 I Unity   : [bots] bot 25: race (our course map)
+1796989727.515 11634 10675 23999 I Unity   : [bots] bot 26: controller on 'Bot 25 lara.dumpling', motor agent on 'MotorAgent'
+1796989727.515 11634 10675 23999 I Unity   : [bots] bot 26: race (our course map)
+1796989727.515 11634 10675 23999 I Unity   : [bots] bot 27: controller on 'Bot 26 Dummy Pickle', motor agent on 'MotorAgent'
+1796989727.515 11634 10675 23999 I Unity   : [bots] bot 27: race (our course map)
+1796989727.515 11634 10675 23999 I Unity   : [bots] bot 28: controller on 'Bot 27 tiger_ace', motor agent on 'MotorAgent'
+1796989727.515 11634 10675 23999 I Unity   : [bots] bot 28: race (our course map)
+1796989727.516 11634 10675 23999 I Unity   : [bots] bot 29: controller on 'Bot 28 Epic Teal Bagel', motor agent on 'MotorAgent'
+1796989727.516 11634 10675 23999 I Unity   : [bots] bot 29: race (our course map)
+1796989727.516 11634 10675 23999 I Unity   : [bots] bot 30: controller on 'Bot 29 Fall Guy 6597', motor agent on 'MotorAgent'
+1796989727.516 11634 10675 23999 I Unity   : [bots] bot 30: race (our course map)
+1796989727.516 11634 10675 23999 I Unity   : [bots] bot 31: controller on 'Bot 30 Fall Guy 8767', motor agent on 'MotorAgent'
+1796989727.516 11634 10675 23999 I Unity   : [bots] bot 31: race (our course map)
+1796989727.529 11634 10675 23999 I Unity   : [KudoBeanTest] round phase: countdown
+1796989727.529 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-2.7, 257.8, -69.1) vel (0.0, 0.0, 0.0) grounded False fps 58
+1796989727.569 11634 10675 23999 I Unity   : [bots] bot 32: controller on 'Bot 31 Always Spicy Flopper', motor agent on 'MotorAgent'
+1796989727.570 11634 10675 23999 I Unity   : [bots] bot 32: race (our course map)
+1796989727.570 11634 10675 23999 I Unity   : [bots] bot 33: controller on 'Bot 32 PaoloTheBoba', motor agent on 'MotorAgent'
+1796989727.570 11634 10675 23999 I Unity   : [bots] bot 33: race (our course map)
+1796989727.570 11634 10675 23999 I Unity   : [bots] bot 34: controller on 'Bot 33 Cosmic Snowy Princess', motor agent on 'MotorAgent'
+1796989727.570 11634 10675 23999 I Unity   : [bots] bot 34: race (our course map)
+1796989727.570 11634 10675 23999 I Unity   : [bots] bot 35: controller on 'Bot 34 Fall Guy 1650', motor agent on 'MotorAgent'
+1796989727.571 11634 10675 23999 I Unity   : [bots] bot 35: race (our course map)
+1796989727.571 11634 10675 23999 I Unity   : [bots] bot 36: controller on 'Bot 35 COOKIE_21', motor agent on 'MotorAgent'
+1796989727.571 11634 10675 23999 I Unity   : [bots] bot 36: race (our course map)
+1796989727.571 11634 10675 23999 I Unity   : [bots] bot 37: controller on 'Bot 36 Radiant Flying Chef', motor agent on 'MotorAgent'
+1796989727.571 11634 10675 23999 I Unity   : [bots] bot 37: race (our course map)
+1796989727.571 11634 10675 23999 I Unity   : [bots] bot 38: controller on 'Bot 37 Fierce Bronze Moose', motor agent on 'MotorAgent'
+1796989727.571 11634 10675 23999 I Unity   : [bots] bot 38: race (our course map)
+1796989727.572 11634 10675 23999 I Unity   : [bots] bot 39: controller on 'Bot 38 Atomic Wiggly Whale', motor agent on 'MotorAgent'
+1796989727.572 11634 10675 23999 I Unity   : [bots] bot 39: race (our course map)
+1796989727.572 11634 10675 23999 I Unity   : [bots] bot 40: controller on 'Bot 39 Cosmic Misty Bean', motor agent on 'MotorAgent'
+1796989727.572 11634 10675 23999 I Unity   : [bots] bot 40: race (our course map)
+1796989727.572 11634 10675 23999 I Unity   : [bots] bot 41: controller on 'Bot 40 espressodepresso', motor agent on 'MotorAgent'
+1796989727.572 11634 10675 23999 I Unity   : [bots] bot 41: race (our course map)
+1796989727.576 11634 10675 23999 I Unity   : [bots] bot 42: controller on 'Bot 41 Fall Guy 4454', motor agent on 'MotorAgent'
+1796989727.576 11634 10675 23999 I Unity   : [bots] bot 42: race (our course map)
+1796989727.576 11634 10675 23999 I Unity   : [bots] bot 43: controller on 'Bot 42 Fall Guy 7798', motor agent on 'MotorAgent'
+1796989727.576 11634 10675 23999 I Unity   : [bots] bot 43: race (our course map)
+1796989727.576 11634 10675 23999 I Unity   : [bots] bot 44: controller on 'Bot 43 Fall Guy 2634', motor agent on 'MotorAgent'
+1796989727.576 11634 10675 23999 I Unity   : [bots] bot 44: race (our course map)
+1796989727.576 11634 10675 23999 I Unity   : [bots] bot 45: controller on 'Bot 44 Simply Squeaking Toad', motor agent on 'MotorAgent'
+1796989727.577 11634 10675 23999 I Unity   : [bots] bot 45: race (our course map)
+1796989727.577 11634 10675 23999 I Unity   : [bots] bot 46: controller on 'Bot 45 Fall Guy 6545', motor agent on 'MotorAgent'
+1796989727.577 11634 10675 23999 I Unity   : [bots] bot 46: race (our course map)
+1796989727.577 11634 10675 23999 I Unity   : [bots] bot 47: controller on 'Bot 46 igorRadishTtv', motor agent on 'MotorAgent'
+1796989727.577 11634 10675 23999 I Unity   : [bots] bot 47: race (our course map)
+1796989727.577 11634 10675 23999 I Unity   : [bots] bot 48: controller on 'Bot 47 Fall Guy 8737', motor agent on 'MotorAgent'
+1796989727.577 11634 10675 23999 I Unity   : [bots] bot 48: race (our course map)
+1796989727.577 11634 10675 23999 I Unity   : [bots] bot 49: controller on 'Bot 48 Sporty Turquoise Pumpkin', motor agent on 'MotorAgent'
+1796989727.578 11634 10675 23999 I Unity   : [bots] bot 49: race (our course map)
+1796989727.578 11634 10675 23999 I Unity   : [bots] bot 50: controller on 'Bot 49 JELLY_42', motor agent on 'MotorAgent'
+1796989727.578 11634 10675 23999 I Unity   : [bots] bot 50: race (our course map)
+1796989727.578 11634 10675 23999 I Unity   : [bots] bot 51: controller on 'Bot 50 Fall Guy 4628', motor agent on 'MotorAgent'
+1796989727.578 11634 10675 23999 I Unity   : [bots] bot 51: race (our course map)
+1796989727.581 11634 10675 23999 I Unity   : [bots] bot 52: controller on 'Bot 51 Mellow Cackling Potato', motor agent on 'MotorAgent'
+1796989727.581 11634 10675 23999 I Unity   : [bots] bot 52: race (our course map)
+1796989727.582 11634 10675 23999 I Unity   : [bots] bot 53: controller on 'Bot 52 Kate_Sloth_84', motor agent on 'MotorAgent'
+1796989727.582 11634 10675 23999 I Unity   : [bots] bot 53: race (our course map)
+1796989727.582 11634 10675 23999 I Unity   : [bots] bot 54: controller on 'Bot 53 SlimeHater', motor agent on 'MotorAgent'
+1796989727.582 11634 10675 23999 I Unity   : [bots] bot 54: race (our course map)
+1796989727.582 11634 10675 23999 I Unity   : [bots] bot 55: controller on 'Bot 54 ClaraF31', motor agent on 'MotorAgent'
+1796989727.582 11634 10675 23999 I Unity   : [bots] bot 55: race (our course map)
+1796989727.582 11634 10675 23999 I Unity   : [bots] bot 56: controller on 'Bot 55 paperbag', motor agent on 'MotorAgent'
+1796989727.583 11634 10675 23999 I Unity   : [bots] bot 56: race (our course map)
+1796989727.583 11634 10675 23999 I Unity   : [bots] bot 57: controller on 'Bot 56 ZoomBean', motor agent on 'MotorAgent'
+1796989727.583 11634 10675 23999 I Unity   : [bots] bot 57: race (our course map)
+1796989727.583 11634 10675 23999 I Unity   : [bots] bot 58: controller on 'Bot 57 itsclara3', motor agent on 'MotorAgent'
+1796989727.583 11634 10675 23999 I Unity   : [bots] bot 58: race (our course map)
+1796989727.583 11634 10675 23999 I Unity   : [bots] bot 59: controller on 'Bot 58 Fall Guy 5289', motor agent on 'MotorAgent'
+1796989727.583 11634 10675 23999 I Unity   : [bots] bot 59: race (our course map)
+1796989727.584 11634 10675 23999 I Unity   : [bots] bot 60: controller on 'Bot 59 Fall Guy 9787', motor agent on 'MotorAgent'
+1796989727.584 11634 10675 23999 I Unity   : [bots] bot 60: race (our course map)
+1796989727.584 11634 10675 23999 I Unity   : [bots] bot 61: controller on 'Bot 60 Mighty Winning Butler', motor agent on 'MotorAgent'
+1796989727.584 11634 10675 23999 I Unity   : [bots] bot 61: race (our course map)
+1796989728.038 11634 10675 23999 I Unity   : <b>[PlayerCameraController]</b> Enabled mouse control
+1796989728.253 11634 10675 23999 I Unity   : [race] moving obstacles after a few seconds of watching:
+1796989728.253 11634 10675 23999 I Unity   :     ENV_Door04_MO (2)/COL_Door04_MO at (0.8,236.8,197.2) size (8.3,5.9,0.9) NOT moving
+1796989728.253 11634 10675 23999 I Unity   :     ENV_Door04_MO/COL_Door04_MO at (-18.0,236.8,197.2) size (8.3,5.9,0.9) NOT moving
+1796989728.253 11634 10675 23999 I Unity   :     ENV_Door04_MO (1)/COL_Door04_MO at (-8.6,236.8,197.2) size (8.3,5.9,0.9) NOT moving, slides 0.0 m (0.00,0.00) in 2.0 s, stops 0.5/0.5 s (not dodged)
+1796989728.253 11634 10675 23999 I Unity   :     ENV_Door03_MO (4)/COL_Door03_MO at (-2.9,250.5,124.5) size (4.6,5.9,0.9) NOT moving, slides 0.0 m (0.00,0.00) in 1.0 s, stops 0.5/0.5 s (not dodged)
+1796989728.253 11634 10675 23999 I Unity   :     ENV_Door03_MO (3)/COL_Door03_MO at (2.7,250.5,124.5) size (4.6,5.9,0.9) NOT moving
+1796989728.253 11634 10675 23999 I Unity   :     ----------------GAMEPLAY/PB_Moving_Sticks_Dynamic_01 (9) at (5.9,255.4,127.5) size (1.5,4.0,1.5) NOT moving, slides 28.0 m (-1.00,0.00) in 1.0 s, stops 0.3/0.3 s (not dodged)
+1796989728.253 11634 10675 23999 I Unity   :     ENV_Door03_MO (1)/COL_Door03_MO at (-14.3,250.5,124.5) size (4.6,5.9,0.9) NOT moving, slides 0.0 m (0.00,0.00) in 1.0 s, stops 0.5/0.5 s (not dodged)
+1796989728.253 11634 10675 23999 I Unity   :     ENV_Door03_MO (2)/COL_Door03_MO at (-8.6,250.5,124.5) size (4.6,
+1796989729.545 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-2.7, 257.8, -69.1) vel (0.0, 0.0, 0.0) grounded False fps 37
+1796989730.412 11634 10675 23999 I Unity   : [race] GO +0.01 s: bot 16 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.412 11634 10675 23999 I Unity   : [race] GO +0.01 s: bot 34 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.412 11634 10675 23999 I Unity   : [race] GO +0.01 s: bot 52 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.440 11634 10675 23999 I Unity   : [race] GO +0.04 s: bot 15 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.440 11634 10675 23999 I Unity   : [race] GO +0.04 s: bot 33 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.441 11634 10675 23999 I Unity   : [race] GO +0.04 s: bot 51 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.446 11634 10675 23999 I Unity   : [race] GO +0.05 s: bot 14 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.446 11634 10675 23999 I Unity   : [race] GO +0.05 s: bot 32 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.446 11634 10675 23999 I Unity   : [race] GO +0.05 s: bot 50 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.478 11634 10675 23999 I Unity   : [race] GO +0.08 s: bot 13 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.478 11634 10675 23999 I Unity   : [race] GO +0.08 s: bot 31 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.479 11634 10675 23999 I Unity   : [race] GO +0.08 s: bot 49 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.483 11634 10675 23999 I Unity   : [race] GO +0.08 s: bot 12 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.483 11634 10675 23999 I Unity   : [race] GO +0.08 s: bot 30 speed 0.0 m/s, stick (0.00,1.00) |1.00|, 'start', in the air, map ready
+1796989730.490 11634 10675 23999 I Unity   : [KudoBots] GO: 61 bean(s) get their physics back
+1796989730.510 11634 10675 23999 I Unity   : [KudoBeanTest] round phase: playing
+1796989730.593 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.InAir, Movement.Move, Jostle.Active
+1796989730.660 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 13.09 s, 0.1 m, -0.3 m; ground 0.0 -> air peak 0.7 -> landing 0.7 m/s (run max 9.5); off a 0° slope (default surface: downhill x1.00 up to 45°, slope gravity 0.00)
+1796989730.802 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.LandStagger, Movement.Move
+1796989730.863 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.LandStagger, Jump.LiftOff, Movement.Move
+1796989731.116 11634 10675 23999 I Unity   : [KudoBeanTest] states: Jump.LiftOff, Movement.Move, Jostle.Active
+1796989731.171 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.InAir, Movement.Move, Jostle.Active
+1796989731.220 11634 10675 23999 I Unity   : [race] bot 11 got hit at (-8.7,257.4,-63.6): speed jumped 6.8 m/s, by nothing moving near (a bean or a bumper?); it was 'start' heading for (0.0,0.0,0.0), paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989731.221 11634 10675 23999 I Unity   : [race] bot 29 got hit at (9.3,257.4,-60.6): speed jumped 6.8 m/s, by nothing moving near (a bean or a bumper?); it was 'start' heading for (0.0,0.0,0.0), paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989731.221 11634 10675 23999 I Unity   : [race] bot 47 got hit at (6.3,257.4,-57.6): speed jumped 6.8 m/s, by nothing moving near (a bean or a bumper?); it was 'start' heading for (0.0,0.0,0.0), paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989731.255 11634 10675 23999 I Unity   : [race] bot 10 got hit at (0.3,257.4,-63.7): speed jumped 6.6 m/s, by nothing moving near (a bean or a bumper?); it was 'start' heading for (0.0,0.0,0.0), paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989731.262 11634 10675 23999 I Unity   : [race] bot 27 got hit at (0.3,257.4,-60.7): speed jumped 6.6 m/s, by nothing moving near (a bean or a bumper?); it was 'start' heading for (0.0,0.0,0.0), paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989731.263 11634 10675 23999 I Unity   : [race] bot 45 got hit at (9.3,257.4,-66.7): speed jumped 6.7 m/s, by nothing moving near (a bean or a bumper?); it was 'start' heading for (0.0,0.0,0.0), paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989731.270 11634 10675 23999 I Unity   : [race] bot 8 got hit at (-2.7,257.4,-63.5): speed jumped 6.9 m/s, by nothing moving near (a bean or a bumper?); it was 'start' heading for (0.0,0.0,0.0), paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989731.270 11634 10675 23999 I Unity   : [race] bot 26 got hit at (-5.1,257.4,-60.6): speed jumped 6.9 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-5.0,257.4,-58.7), paying attention, looks 0.5 s ahead; amateur, pushers: none yet
+1796989731.308 11634 10675 23999 I Unity   : [race] bot 61 got hit at (-2.0,257.4,-65.9): speed jumped 6.2 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-2.0,257.4,-63.2), NOT paying attention, looks 0.5 s ahead; amateur, pushers: none yet
+1796989731.309 11634 10675 23999 I Unity   : [bots] perf: 60 bot(s), bot brains 1.65 ms per physics step, server ~55 physics steps/s, 0 rays/s, race bots think every 18 steps (big lobby)
+1796989731.480 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 0.60 s, 4.0 m, -0.4 m; ground 4.2 -> air peak 8.7 -> landing 8.7 m/s (run max 9.5); off a 0° slope (default surface: downhill x1.00 up to 45°, slope gravity 0.00)
+1796989731.531 11634 10675 23999 I Unity   : [KudoBeanTest] hit 17.0 by 'Colliders' [----------------NAVIGATION] layer 8 tag Untagged, rel vel 17.0, impulse/kg 15.3, grounded True -> pin 0.86, tilt 0 | ragdoll heard 2, last 17.0 x0.20 -> pin 0.86
+1796989731.531 11634 10675 23999 I Unity   : [KudoBeanTest] unpinned to 0.86 (tilt 0, vel 9.5, grounded True)
+1796989731.577 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.LandStagger, Movement.Move
+1796989731.616 11634 10675 23999 I Unity   : [race] bot 60 got hit at (-11.5,257.4,-65.6): speed jumped 8.0 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-9.5,257.4,-64.7), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989731.684 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 0.15 s after landing 9.5 m/s on a 0° slope
+1796989731.732 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-4.3, 257.4, -62.3) vel (-1.5, 0.0, 9.4) grounded True fps 25
+1796989731.794 11634 10675 23999 I Unity   : [KudoGraphics] perf (LOW, FallGuy_ChompChomp_01): 45 fps, slowest frame 182 ms, 1.3 physics step(s) a frame, 60 bot(s), 6.4 bot animation(s) stepped a frame; ms a frame: physics-step scripts 3.4, physics 1.9, Update 1.6, animators 0.4, LateUpdate 2.9 (bot animations 1.2), drawing + waiting 12.2
+1796989731.886 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989731.886 11634 10675 23999 I Unity   : [KudoBeanTest] repinned: lowest pin 0.86, most tilt 1 (stumble needs pin <= 0.70 and tilt >= 10, stun tilt > 60)
+1796989732.337 11634 10675 23999 I Unity   : [bots] bot 37 grabs 'Bot 34 Fall Guy 1650' 0.5 m away
+1796989732.790 11634 10675 23999 I Unity   : [race] bot 50 got hit at (-6.7,257.4,-50.5): speed jumped 6.1 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-8.0,257.4,-51.2), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989732.898 11634 10675 23999 I Unity   : [race] bot 44 got hit at (-5.6,257.4,-46.0): speed jumped 9.1 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-5.0,257.4,-46.7), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989732.912 11634 10675 23999 I Unity   : [race] bot 60 got hit at (-5.0,257.4,-57.5): speed jumped 8.2 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-6.5,257.4,-57.2), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989733.014 11634 10675 23999 I Unity   : [race] bot 19 got hit at (-4.3,257.4,-53.7): speed jumped 6.4 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-5.0,257.4,-54.2), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989733.014 11634 10675 23999 I Unity   : [race] bot 37 got hit at (-19.3,257.4,-52.9): speed jumped 9.9 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-18.5,257.4,-49.7), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989733.065 11634 10675 23999 I Unity   : [race] bot 35 got hit at (-20.6,257.4,-52.3): speed jumped 9.3 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-23.0,257.4,-49.7), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989733.238 11634 10675 23999 I Unity   : [race] bot 24 got hit at (-21.8,257.4,-51.6): speed jumped 6.4 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-21.5,257.4,-51.2), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989733.283 11634 10675 23999 I Unity   : [race] bot 22 got hit at (-27.9,257.4,-52.1): speed jumped 7.5 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-27.5,257.4,-52.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989733.329 11634 10675 23999 I Unity   : [race] bot 20 got hit at (-20.1,258.1,-54.1): speed jumped 7.5 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-23.0,257.4,-52.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989733.386 11634 10675 23999 I Unity   : [race] bot 16 got hit at (4.3,257.4,-49.9): speed jumped 10.3 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (7.0,257.4,-49.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989733.387 11634 10675 23999 I Unity   : [race] bot 34 got hit at (-4.0,257.4,-52.6): speed jumped 6.6 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-5.0,257.4,-52.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989733.401 11634 10675 23999 I Unity   : [KudoBeanTest] hit 12.0 by 'COL_FloorMain_MO' [----------------ENVIRONMENT] layer 0 tag Untagged, rel vel 12.0, impulse/kg 2.8, grounded True -> pin 1.00, tilt 1 | ragdoll heard 4, last 12.0: under 14
+1796989733.488 11634 10675 23999 I Unity   : [race] the moving walls/doors at 197.1: gaps (across the course, how often open, every how many s): [-22.4..-14.9 m, 75%, ?] [-12.9..-5.4 m, 93%, ?] [-3.4..4.1 m, 75%, ?] (51 of 146 spots along it have floor, 45 were ever open)
+1796989733.488 11634 10675 23999 I Unity   : [race] the moving walls/doors at 124.4: gaps (across the course, how often open, every how many s): [-22.4..-18.4 m, 81%, ?] [-16.4..-12.4 m, 86%, ?] [-10.4..-6.9 m, 81%, ?] [-5.4..-1.4 m, 86%, ?] [0.1..4.1 m, 81%, ?] (45 of 146 spots along it have floor, 39 were ever open)
+1796989733.489 11634 10675 23999 I Unity   : [race] the moving walls/doors at 76.5: gaps (across the course, how often open, every how many s): [-39.4..-34.4 m, 99%, ?] [-32.9..-28.4 m, 99%, ?] [-26.4..-21.4 m, 99%, ?] [-19.4..-14.9 m, 99%, ?] [-11.4..-6.4 m, 99%, ?] [-2.4..2.1 m, 99%, ?] [4.1..8.6 m, 99%, ?] [10.6..15.1 m, 99%, ?] [17.1..22.1 m, 99%, ?] (99 of 146 spots along it have floor, 85 were ever open)
+1796989733.489 11634 10675 23999 I Unity   : [race] the moving walls/doors at 40.5: gaps (across the course, how often open, every how many s): [-32.4..-23.9 m, 81%, ?] [-19.4..-10.4 m, 88%, ?] [-6.9..2.6 m, 81%, ?] [6.1..15.1 m, 88%, ?] (75 of 146 spots along it have floor, 72 were ever open)
+1796989733.489 11634 10675 23999 I Unity   : [race] the moving walls/doors at 7.5: gaps (across the course, how often open, every how many s): [-32.4..-23.9 m, 93%, ?] [-19.4..-10.4 m, 75%, ?] [-6.9..2.6 m, 93%, ?] [6.1..15.1 m, 75%, ?] (75 of 146 spots along it have floor, 72 were ever open)
+1796989733.489 11634 10675 23999 I Unity   : [race] the moving walls/doors at -25.5: gaps (across the course, how often open, every how many s): [-32.4..-18.9 m, 46%, ?] [-15.4..-1.9 m, 100%, ?] [2.1..15.6 m, 83%, ?] (84 of 146 spots along it have floor, 81 were ever open)
+1796989733.515 11634 10675 23999 I Unity   : [KudoBeanTest] hit 15.0 by 'COL_FloorMain_MO' [----------------ENVIRONMENT] layer 0 tag Untagged, rel vel 15.0, impulse/kg 1.6, grounded True -> pin 0.40, tilt 1 | ragdoll heard 5, last 15.0 x1.00 -> pin 0.40
+1796989733.515 11634 10675 23999 I Unity   : [KudoBeanTest] unpinned to 0.40 (tilt 1, vel 16.3, grounded True)
+1796989733.595 11634 10675 23999 I Unity   : [race] bot 5 got hit at (-25.5,257.4,-50.2): speed jumped 12.0 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-23.0,257.4,-49.7), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989733.611 11634 10675 23999 I Unity   : [race] bot 21 got hit at (-26.7,257.4,-47.3): speed jumped 8.7 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-26.0,257.4,-48.2), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989733.896 11634 10675 23999 I Unity   : [KudoBeanTest] states: Stumble.StumbleBackwards, Movement.Move, Jostle.Active
+1796989733.896 11634 10675 23999 I Unity   : [KudoBeanTest] hit 16.7 by 'Bot 9 Hungry Spicy Sergeant' layer 9 tag Untagged, rel vel 16.7, impulse/kg 1.7, grounded True -> pin 0.40, tilt 15 | ragdoll heard 6, last 16.7 x0.20 -> pin 0.87
+1796989733.935 11634 10675 23999 I Unity   : [race] bot 40 got hit at (-22.2,257.4,-43.9): speed jumped 7.6 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-23.0,257.4,-45.2), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989733.947 11634 10675 23999 I Unity   : [KudoBeanTest] pos (3.0, 257.5, -41.7) vel (-2.2, 0.2, 7.3) grounded True fps 19
+1796989733.982 11634 10675 23999 I Unity   : [bots] bot 56 grabs 'Bot 57 itsclara3' 0.7 m away
+1796989734.172 11634 10675 23999 I Unity   : [KudoBeanTest] states: Ragdoll.Stunned
+1796989734.424 11634 10675 23999 I Unity   : [race] bot 31 got hit at (10.7,257.4,-38.0): speed jumped 6.5 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (10.0,257.4,-39.2), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989734.493 11634 10675 23999 I Unity   : [race] bot 27 got hit at (14.2,257.4,-38.9): speed jumped 7.3 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (11.5,257.4,-39.2), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989734.498 11634 10675 23999 I Unity   : [KudoBeanTest] states: Ragdoll.GetUp
+1796989734.498 11634 10675 23999 I Unity   : [KudoBeanTest] repinned: lowest pin 0.40, most tilt 82 (stumble needs pin <= 0.70 and tilt >= 10, stun tilt > 60)
+1796989734.865 11634 10675 23999 I Unity   : Applying external force to: Bot 45 Fall Guy 6545 (UnityEngine.CapsuleCollider)
+1796989735.021 11634 10675 23999 I Unity   : Applying external force to: Bot 46 igorRadishTtv (UnityEngine.CapsuleCollider)
+1796989735.028 11634 10675 23999 I Unity   : Applying external force to: Bot 41 Fall Guy 4454 (UnityEngine.CapsuleCollider)
+1796989735.087 11634 10675 23999 I Unity   : Applying external force to: Bot 40 espressodepresso (UnityEngine.CapsuleCollider)
+1796989735.095 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989735.128 11634 10675 23999 I Unity   : [race] bot 47 got hit at (9.6,257.4,-26.7): speed jumped 11.4 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 0.7 m away; it was 'gate-wait' heading for (10.0,257.4,-27.2), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989735.185 11634 10675 23999 I Unity   : Applying external force to: Bot 28 Epic Teal Bagel (UnityEngine.CapsuleCollider)
+1796989735.192 11634 10675 23999 I Unity   : Applying external force to: Bot 43 Fall Guy 2634 (UnityEngine.CapsuleCollider)
+1796989735.196 11634 10675 23999 I Unity   : [race] bot 24 got hit at (-8.6,257.4,-42.2): speed jumped 6.2 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-8.0,257.4,-40.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989735.196 11634 10675 23999 I Unity   : [race] bot 42 got hit at (-5.3,257.4,-26.7): speed jumped 8.5 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.7 m away; it was 'gate-run' heading for (-5.0,257.4,-25.7), NOT paying attention, looks 0.5 s ahead; amateur, pushers: none yet
+1796989735.241 11634 10675 23999 I Unity   : [race] bot 40 got hit at (-23.4,257.4,-33.2): speed jumped 6.8 m/s, by nothing moving near (a bean or a bumper?); it was 'gate-run' heading for (-24.5,257.4,-34.7), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989735.241 11634 10675 23999 I Unity   : [race] bot 58 got hit at (8.4,257.4,-42.0): speed jumped 8.1 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (8.5,257.4,-39.2), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989735.247 11634 10675 23999 I Unity   : Applying external force to: Bot 27 tiger_ace (UnityEngine.CapsuleCollider)
+1796989735.247 11634 10675 23999 I Unity   : Applying external force to: Bot 42 Fall Guy 7798 (UnityEngine.CapsuleCollider)
+1796989735.295 11634 10675 23999 I Unity   : [race] bot 38 got hit at (-21.9,257.4,-31.2): speed jumped 9.3 m/s, by 'ENV_Door05_MO/COL_Door05_MO' 5.3 m away; it was 'gate-run' heading for (-23.0,257.4,-30.2), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989735.295 11634 10675 23999 I Unity   : [race] bot 56 got hit at (7.4,257.4,-41.6): speed jumped 8.3 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (7.0,257.4,-39.2), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989735.299 11634 10675 23999 I Unity   : Applying external force to: Bot 25 lara.dumpling (UnityEngine.CapsuleCollider)
+1796989735.415 11634 10675 23999 I Unity   : Applying external force to: Bot 51 Mellow Cackling Potato (UnityEngine.CapsuleCollider)
+1796989735.419 11634 10675 23999 I Unity   : [race] bot 30 got hit at (7.3,257.4,-30.5): speed jumped 8.9 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 4.5 m away; it was 'gate-run' heading for (10.0,257.4,-30.2), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989735.472 11634 10675 23999 I Unity   : [race] bot 28 got hit at (-10.2,257.4,-26.6): speed jumped 7.0 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.6 m away; it was 'run' heading for (-9.5,257.4,-25.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989735.473 11634 10675 23999 I Unity   : [race] bot 46 got hit at (9.8,257.4,-27.6): speed jumped 10.4 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 1.7 m away; it was 'gate-wait' heading for (8.5,257.4,-22.7), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989735.516 11634 10675 23999 I Unity   : [race] bot 44 got hit at (-5.2,257.4,-26.4): speed jumped 8.9 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.4 m away; it was 'gate-run' heading for (-5.0,257.4,-24.2), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989735.569 11634 10675 23999 I Unity   : Applying external force to: Bot 24 turbottv97 (UnityEngine.CapsuleCollider)
+1796989735.573 11634 10675 23999 I Unity   : [race] bot 41 got hit at (3.7,257.4,-26.4): speed jumped 9.4 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 0.4 m away; it was 'gate-wait' heading for (5.5,257.4,-22.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989735.621 11634 10675 23999 I Unity   : [race] bot 21 got hit at (-20.3,257.4,-32.3): speed jumped 6.2 m/s, by nothing moving near (a bean or a bumper?); it was 'gate-run' heading for (-23.0,257.4,-31.7), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989735.627 11634 10675 23999 I Unity   : Applying external force to: Bot 10 Undefeated Racing Goober (UnityEngine.CapsuleCollider)
+1796989735.635 11634 10675 23999 I Unity   : Applying external force to: Bot 50 Fall Guy 4628 (UnityEngine.CapsuleCollider)
+1796989735.635 11634 10675 23999 I Unity   : Applying external force to: Bot 49 JELLY_42 (UnityEngine.CapsuleCollider)
+1796989735.636 11634 10675 23999 I Unity   : Applying external force to: Bot 47 Fall Guy 8737 (UnityEngine.CapsuleCollider)
+1796989735.639 11634 10675 23999 I Unity   : [race] bot 37 got hit at (-12.3,257.4,-40.1): speed jumped 10.2 m/s, by nothing moving near (a bean or a bumper?); it was 'run' heading for (-12.5,257.4,-36.2), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989735.689 11634 10675 23999 I Unity   : [race] bot 53 got hit at (-15.9,257.4,-28.0): speed jumped 7.9 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 2.1 m away; it was 'gate-run' heading for (-23.0,257.4,-24.2), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989735.747 11634 10675 23999 I Unity   : [race] bot 13 got hit at (9.8,257.4,-31.9): speed jumped 9.2 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 6.0 m away; it was 'gate-wait' heading for (10.0,257.4,-33.2), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989735.748 11634 10675 23999 I Unity   : [race] bot 49 got hit at (-0.3,257.4,-28.0): speed jumped 7.6 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 2.4 m away; it was 'gate-wait' heading for (5.5,257.4,-24.2), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989735.794 11634 10675 23999 I Unity   : [race] bot 29 got hit at (11.2,258.9,-28.7): speed jumped 12.6 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 2.8 m away; it was 'gate-wait' heading for (10.0,257.4,-22.7), paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989735.800 11634 10675 23999 I Unity   : Applying external force to: Bot 9 Hungry Spicy Sergeant (UnityEngine.CapsuleCollider)
+1796989735.803 11634 10675 23999 I Unity   : [race] bot 10 got hit at (6.3,257.4,-26.3): speed jumped 7.1 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 0.4 m away; it was 'gate-wait' heading for (5.5,257.4,-27.2), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989735.845 11634 10675 23999 I Unity   : [race] bot 45 got hit at (8.7,257.4,-29.8): speed jumped 7.6 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 3.9 m away; it was 'gate-wait' heading for (10.0,257.4,-30.2), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989735.853 11634 10675 23999 I Unity   : [race] bot 26 got hit at (-6.7,257.4,-26.6): speed jumped 10.7 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.7 m away; it was 'gate-wait' heading for (-5.0,257.4,-22.7), NOT paying attention, looks 0.5 s ahead; amateur, pushers: none yet
+1796989735.862 11634 10675 23999 I Unity   : [race] bot 43 got hit at (-4.2,257.4,-27.7): speed jumped 7.2 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 1.8 m away; it was 'gate-wait' heading for (-5.0,257.4,-22.7), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989735.901 11634 10675 23999 I Unity   : [race] bot 6 got hit at (-8.5,257.4,-33.5): speed jumped 7.0 m/s, by nothing moving near (a bean or a bumper?); it was 'gate-wait' heading for (-6.5,257.4,-34.7), paying attention, looks 0.5 s ahead; amateur, pushers: none yet
+1796989735.906 11634 10675 23999 I Unity   : Applying external force to: Bot 31 Always Spicy Flopper (UnityEngine.CapsuleCollider)
+1796989735.914 11634 10675 23999 I Unity   : Applying external force to: Bot 45 Fall Guy 6545 (UnityEngine.CapsuleCollider)
+1796989735.914 11634 10675 23999 I Unity   : Applying external force to: Bot 35 COOKIE_21 (UnityEngine.CapsuleCollider)
+1796989735.925 11634 10675 23999 I Unity   : [KudoBeanTest] states: Idle.Idle, Jostle.Active
+1796989735.979 11634 10675 23999 I Unity   : Applying external force to: Bot 25 lara.dumpling (UnityEngine.CapsuleCollider)
+1796989736.016 11634 10675 23999 I Unity   : [race] bot 18 got hit at (-20.9,257.4,-26.4): speed jumped 7.0 m/s, by 'ENV_Door05_MO/COL_Door05_MO' 0.5 m away; it was 'gate-run' heading for (-23.0,257.4,-27.2), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989736.021 11634 10675 23999 I Unity   : Applying external force to: Bot 7 Fall Guy 5580 (UnityEngine.CapsuleCollider)
+1796989736.029 11634 10675 23999 I Unity   : Applying external force to: Bot 60 Mighty Winning Butler (UnityEngine.CapsuleCollider)
+1796989736.034 11634 10675 23999 I Unity   : [race] bot 52 got hit at (-3.9,257.4,-26.8): speed jumped 12.0 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.9 m away; it was 'gate-wait' heading for (-8.0,257.4,-22.7), paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989736.079 11634 10675 23999 I Unity   : [race] bot 32 got hit at (14.0,257.4,-26.4): speed jumped 7.5 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 0.5 m away; it was 'gate-wait' heading for (11.5,257.4,-25.7), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989736.079 11634 10675 23999 I Unity   : [race] bot 50 got hit at (-3.4,257.7,-26.0): speed jumped 10.3 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.1 m away; it was 'gate-wait' heading for (-5.0,257.4,-24.2), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989736.092 11634 10675 23999 I Unity   : Applying external force to: Bot 32 PaoloTheBoba (UnityEngine.CapsuleCollider)
+1796989736.093 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989736.187 11634 10675 23999 I Unity   : [race] bot 9 got hit at (-4.4,257.4,-26.8): speed jumped 8.6 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.9 m away; it was 'gate-wait' heading for (-3.5,257.4,-24.2), paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989736.193 11634 10675 23999 I Unity   : Applying external force to: Bot 52 Kate_Sloth_84 (UnityEngine.CapsuleCollider)
+1796989736.205 11634 10675 23999 I Unity   : [race] bot 25 got hit at (-4.5,258.2,-28.7): speed jumped 11.5 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 2.8 m away; it was 'gate-wait' heading for (-5.0,257.4,-21.2), NOT paying attention, looks 0.5 s ahead; amateur, pushers: none yet
+1796989736.210 11634 10675 23999 I Unity   : Applying external force to: Bot 42 Fall Guy 7798 (UnityEngine.CapsuleCollider)
+1796989736.211 11634 10675 23999 I Unity   : Applying external force to: Bot 18 JellyLegs (UnityEngine.CapsuleCollider)
+1796989736.212 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-1.1, 257.4, -36.8) vel (-1.0, 0.0, 1.4) grounded True fps 18
+1796989736.250 11634 10675 23999 I Unity   : [race] bot 59 got hit at (3.4,257.4,-31.1): speed jumped 8.0 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 5.1 m away; it was 'gate-wait' heading for (5.5,257.4,-31.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989736.311 11634 10675 23999 I Unity   : [bots] perf: 60 bot(s), bot brains 3.01 ms per physics step, server ~55 physics steps/s, 0 rays/s, race bots think every 18 steps (big lobby)
+1796989736.326 11634 10675 23999 I Unity   : Applying external force to: Bot 8 ToadMo (UnityEngine.CapsuleCollider)
+1796989736.372 11634 10675 23999 I Unity   : Applying external force to: Bot 51 Mellow Cackling Potato (UnityEngine.CapsuleCollider)
+1796989736.379 11634 10675 23999 I Unity   : Applying external force to: Bot 53 SlimeHater (UnityEngine.CapsuleCollider)
+1796989736.412 11634 10675 23999 I Unity   : [race] bot 33 got hit at (-9.5,257.4,-26.5): speed jumped 7.5 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.6 m away; it was 'gate-wait' heading for (-6.5,257.4,-24.2), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989736.413 11634 10675 23999 I Unity   : [race] bot 51 got hit at (-10.2,257.4,-27.1): speed jumped 11.9 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 1.2 m away; it was 'gate-wait' heading for (-5.0,257.4,-22.7), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989736.417 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989736.477 11634 10675 23999 I Unity   : Applying external force to: Bot 11 Funky Stripy Rhino (UnityEngine.CapsuleCollider)
+1796989736.530 11634 10675 23999 I Unity   : Applying external force to: Bot 1 meteorite (UnityEngine.CapsuleCollider)
+1796989736.533 11634 10675 23999 I Unity   : [race] bot 8 got hit at (-4.4,257.4,-27.8): speed jumped 7.1 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 1.8 m away; it was 'gate-wait' heading for (-5.0,257.4,-22.7), paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989736.539 11634 10675 23999 I Unity   : Applying external force to: Bot 48 Sporty Turquoise Pumpkin (UnityEngine.CapsuleCollider)
+1796989736.539 11634 10675 23999 I Unity   : Applying external force to: Bot 16 Shiny Crunching Ogre (UnityEngine.CapsuleCollider)
+1796989736.542 11634 10675 23999 I Unity   : [race] bot 61 got hit at (-3.8,257.4,-26.4): speed jumped 9.3 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.4 m away; it was 'gate-wait' heading for (-5.0,257.4,-22.7), NOT paying attention, looks 0.5 s ahead; amateur, pushers: none yet
+1796989736.593 11634 10675 23999 I Unity   : [race] bot 58 got hit at (6.1,257.4,-32.3): speed jumped 9.2 m/s, by nothing moving near (a bean or a bumper?); it was 'gate-wait' heading for (8.5,257.4,-31.7), paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989736.639 11634 10675 23999 I Unity   : [race] bot 2 got hit at (-6.6,257.4,-26.7): speed jumped 10.1 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.7 m away; it was 'gate-wait' heading for (-8.0,257.4,-25.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989736.686 11634 10675 23999 I Unity   : [race] bot 54 got hit at (-5.2,257.4,-26.5): speed jumped 8.0 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.6 m away; it was 'gate-wait' heading for (-5.0,257.4,-25.7), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989736.700 11634 10675 23999 I Unity   : [race] bot 16 got hit at (8.8,257.4,-24.2): speed jumped 9.7 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 0.9 m away; it was 'gate-run' heading for (8.5,257.4,-24.2), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989736.707 11634 10675 23999 I Unity   : [KudoBeanTest] states: Idle.Idle, Jostle.Active
+1796989736.747 11634 10675 23999 I Unity   : Applying external force to: Bot 5 xXEpicJumperXx (UnityEngine.CapsuleCollider)
+1796989736.785 11634 10675 23999 I Unity   : [race] bot 12 got hit at (-5.9,257.4,-26.4): speed jumped 9.2 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.4 m away; it was 'gate-wait' heading for (-5.0,257.4,-24.2), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989736.839 11634 10675 23999 I Unity   : [race] bot 46 got hit at (7.6,257.4,-22.4): speed jumped 11.3 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 2.6 m away; it was 'gate-go' heading for (7.0,257.4,-22.7), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989736.844 11634 10675 23999 I Unity   : Applying external force to: Bot 59 Fall Guy 9787 (UnityEngine.CapsuleCollider)
+1796989736.853 11634 10675 23999 I Unity   : Applying external force to: Bot 20 ChloeH98 (UnityEngine.CapsuleCollider)
+1796989736.854 11634 10675 23999 I Unity   : Applying external force to: Bot 24 turbottv97 (UnityEngine.CapsuleCollider)
+1796989736.898 11634 10675 23999 I Unity   : [race] bot 7 got hit at (-23.0,257.4,-27.4): speed jumped 8.9 m/s, by 'ENV_Door05_MO/COL_Door05_MO' 1.4 m away; it was 'dawdle' heading for (-27.5,257.4,-24.2), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989736.903 11634 10675 23999 I Unity   : Applying external force to: Bot 7 Fall Guy 5580 (UnityEngine.CapsuleCollider)
+1796989736.906 11634 10675 23999 I Unity   : [race] bot 60 got hit at (-2.9,257.4,-26.6): speed jumped 10.8 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.6 m away; it was 'run' heading for (-5.0,257.4,-25.7), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989736.915 11634 10675 23999 I Unity   : [race] bot 41 got hit at (4.7,258.4,-24.1): speed jumped 6.4 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 1.0 m away; it was 'gate-go' heading for (5.5,257.4,-21.2), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989736.954 11634 10675 23999 I Unity   : Applying external force to: Bot 39 Cosmic Misty Bean (UnityEngine.CapsuleCollider)
+1796989736.957 11634 10675 23999 I Unity   : [race] bot 3 got hit at (-8.3,257.4,-27.7): speed jumped 10.8 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 1.7 m away; it was 'gate-wait' heading for (-9.5,257.4,-22.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989736.958 11634 10675 23999 I Unity   : [race] bot 21 got hit at (-12.5,257.4,-26.7): speed jumped 9.4 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.8 m away; it was 'gate-wait' heading for (-12.5,257.4,-25.7), NOT paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989737.011 11634 10675 23999 I Unity   : Applying external force to: Bot 30 Fall Guy 8767 (UnityEngine.CapsuleCollider)
+1796989737.022 11634 10675 23999 I Unity   : [race] bot 53 got hit at (-14.0,257.4,-26.5): speed jumped 12.2 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.6 m away; it was 'gate-wait' heading for (-9.5,257.4,-22.7), paying attention, looks 0.7 s ahead; amateur, pushers: none yet
+1796989737.085 11634 10675 23999 I Unity   : Applying external force to: Bot 3 BurgerKid37 (UnityEngine.CapsuleCollider)
+1796989737.086 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989737.115 11634 10675 23999 I Unity   : [race] bot 49 got hit at (-7.6,257.4,-27.7): speed jumped 7.7 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 1.8 m away; it was 'gate-wait' heading for (-5.0,257.4,-22.7), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989737.130 11634 10675 23999 I Unity   : [race] bot 47 got hit at (9.5,258.4,-24.5): speed jumped 7.1 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 0.5 m away; it was 'gate-go' heading for (10.0,257.4,-22.7), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989737.171 11634 10675 23999 I Unity   : [race] bot 10 got hit at (6.4,257.4,-24.0): speed jumped 9.5 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 1.1 m away; it was 'gate-go' heading for (7.0,257.4,-22.7), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989737.175 11634 10675 23999 I Unity   : Applying external force to: Bot 38 Atomic Wiggly Whale (UnityEngine.CapsuleCollider)
+1796989737.179 11634 10675 23999 I Unity   : [race] bot 27 got hit at (4.7,257.4,-25.7): speed jumped 10.5 m/s, by 'ENV_Door05_MO (2)/COL_Door05_MO' 0.0 m away; it was 'gate-run' heading for (8.5,257.4,-25.7), NOT paying attention, looks 0.6 s ahead; amateur, pushers: none yet
+1796989737.227 11634 10675 23999 I Unity   : Applying external force to: Bot 37 Fierce Bronze Moose (UnityEngine.CapsuleCollider)
+1796989737.230 11634 10675 23999 I Unity   : [race] bot 6 got hit at (-10.7,257.4,-26.4): speed jumped 9.5 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.4 m away; it was 'gate-wait' heading for (-6.5,257.4,-22.7), NOT paying attention, looks 0.5 s ahead; amateur, pushers: none yet
+1796989737.245 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989737.245 11634 10675 23999 I Unity   : Applying external force to: Bot 18 JellyLegs (UnityEngine.CapsuleCollider)
+1796989737.278 11634 10675 23999 I Unity   : [race] bot 4 got hit at (-6.6,257.4,-26.6): speed jumped 8.4 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.7 m away; it was 'gate-wait' heading for (-8.0,257.4,-24.2), NOT paying attention, looks 0.4 s ahead; noob, pushers: none yet
+1796989737.295 11634 10675 23999 I Unity   : [race] bot 38 got hit at (-5.7,257.4,-26.8): speed jumped 7.3 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.9 m away; it was 'gate-wait' heading for (-9.5,257.4,-22.7), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989737.301 11634 10675 23999 I Unity   : Applying external force to: Bot 23 COMBO_47 (UnityEngine.CapsuleCollider)
+1796989737.356 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move
+1796989737.405 11634 10675 23999 I Unity   : [race] 7 s: 60 bot(s), 0 finished (pro 0/0, amateur 0/30, noob 0/30), 79 hit(s) so far; gate-wait 34 run 19 gate-go 4 gate-run 2 stunned 1; still to go: leader 385, middle 396, last 406
+1796989737.410 11634 10675 23999 I Unity   : Applying external force to: Bot 25 lara.dumpling (UnityEngine.CapsuleCollider)
+1796989737.419 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989737.469 11634 10675 23999 I Unity   : Applying external force to: Bot 58 Fall Guy 5289 (UnityEngine.CapsuleCollider)
+1796989737.502 11634 10675 23999 I Unity   : [race] bot 28 got hit at (-8.0,257.4,-26.6): speed jumped 7.6 m/s, by 'ENV_Door05_MO (1)/COL_Door05_MO' 0.7 m away; it was 'gate-wait' heading for (-9.5,257.4,-21.2), NOT paying attention, looks 0.5 s ahead; noob, pushers: none yet
+1796989737.507 11634 10675 23999 I Unity   : Applying external force to: Bot 29 Fall Guy 6597 (UnityEngine.CapsuleCollider)
+1796989737.524 11634 10675 23999 I Unity   : Applying external force to: Bot 51 Mellow Cackling Potato (UnityEngine.CapsuleCollider)
+1796989737.525 11634 10675 23999 I Unity   : Applying external force to: Bot 6 Never Pink Robot (UnityEngine.CapsuleCollider)
+1796989737.680 11634 10675 23999 I Unity   : Applying external force to: Bot 35 COOKIE_21 (UnityEngine.CapsuleCollider)
+1796989737.718 11634 10675 23999 I Unity   : Applying external force to: Bot 36 Radiant Flying Chef (UnityEngine.CapsuleCollider)
+1796989737.782 11634 10675 23999 I Unity   : Applying external force to: Bot 8 ToadMo (UnityEngine.CapsuleCollider)
+1796989737.888 11634 10675 23999 I Unity   : Applying external force to: Bot 48 Sporty Turquoise Pumpkin (UnityEngine.CapsuleCollider)
+1796989737.922 11634 10675 23999 I Unity   : Applying external force to: Bot 50 Fall Guy 4628 (UnityEngine.CapsuleCollider)
+1796989737.987 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989738.082 11634 10675 23999 I Unity   : Applying external force to: Bot 59 Fall Guy 9787 (UnityEngine.CapsuleCollider)
+1796989738.133 11634 10675 23999 I Unity   : Applying external force to: Bot 57 itsclara3 (UnityEngine.CapsuleCollider)
+1796989738.150 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989738.185 11634 10675 23999 I Unity   : Applying external force to: Bot 32 PaoloTheBoba (UnityEngine.CapsuleCollider)
+1796989738.415 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-10.6, 257.4, -31.5) vel (-2.7, 0.0, 8.7) grounded True fps 19
+1796989738.675 11634 10675 23999 I Unity   : [KudoBeanTest] states: Jump.LiftOff, Movement.Move, Jostle.Active
+1796989738.727 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.InAir, Movement.Move, Jostle.Active
+1796989738.832 11634 10675 23999 I Unity   : [bots] bot 59 grabs 'Bot 7 Fall Guy 5580' 0.1 m away
+1796989738.999 11634 10675 23999 I Unity   : Applying external force to: Bot 56 ZoomBean (UnityEngine.CapsuleCollider)
+1796989739.173 11634 10675 23999 I Unity   : [KudoBeanTest] hit 11.6 by 'Chest' [Bot 37 Fierce Bronze Moose] layer 14 tag Untagged, rel vel 11.6, impulse/kg 2.5, grounded False -> pin 1.00, tilt 3 | ragdoll heard 7, last 11.6: under 14
+1796989739.229 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 0.50 s, 4.5 m, +1.0 m; ground 9.5 -> air peak 9.5 -> landing 7.8 m/s (run max 9.5); off a 0° slope (default surface: downhill x1.00 up to 45°, slope gravity 0.00)
+1796989739.339 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.LandStagger, Movement.Move
+1796989739.544 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 0.15 s after landing 5.8 m/s on a 0° slope
+1796989739.596 11634 10675 23999 I Unity   : [KudoBeanTest] hit 12.6 by 'COL_FloorMain_MO' [----------------ENVIRONMENT] layer 0 tag Untagged, rel vel 12.6, impulse/kg 11.8, grounded True -> pin 1.00, tilt 1 | ragdoll heard 9, last 12.6: under 14
+1796989739.631 11634 10675 23999 I Unity   : [bots] bot 33 grabs 'Bot 43 Fall Guy 2634' 0.8 m away
+1796989739.644 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989739.845 11634 10675 23999 I Unity   : Applying external force to: Bot 31 Always Spicy Flopper (UnityEngine.CapsuleCollider)
+1796989739.846 11634 10675 23999 I Unity   : Applying external force to: Bot 17 Fall Guy 9424 (UnityEngine.CapsuleCollider)
+1796989739.891 11634 10675 23999 I Unity   : Applying external force to: Bot 47 Fall Guy 8737 (UnityEngine.CapsuleCollider)
+1796989739.933 11634 10675 23999 I Unity   : Applying external force to: Bot 21 Fall Guy 7609 (UnityEngine.CapsuleCollider)
+1796989740.152 11634 10675 23999 I Unity   : Applying external force to: Bot 45 Fall Guy 6545 (UnityEngine.CapsuleCollider)
+1796989740.160 11634 10675 23999 I Unity   : Applying external force to: Bot 14 Fantastic Teal Yak (UnityEngine.CapsuleCollider)
+1796989740.195 11634 10675 23999 I Unity   : [bots] bot 37 grabs 'Bot 25 lara.dumpling' 0.5 m away
+1796989740.207 11634 10675 23999 I Unity   : Applying external force to: Bot 15 Silly Sliding Jester (UnityEngine.CapsuleCollider)
+1796989740.257 11634 10675 23999 I Unity   : Applying external force to: Bot 22 Fall Guy 3187 (UnityEngine.CapsuleCollider)
+1796989740.307 11634 10675 23999 I Unity   : Applying external force to: Bot 9 Hungry Spicy Sergeant (UnityEngine.CapsuleCollider)
+1796989740.420 11634 10675 23999 I Unity   : Applying external force to: Bot 45 Fall Guy 6545 (UnityEngine.CapsuleCollider)
+1796989740.469 11634 10675 23999 I Unity   : Applying external force to: Bot 47 Fall Guy 8737 (UnityEngine.CapsuleCollider)
+1796989740.470 11634 10675 23999 I Unity   : Applying external force to: Bot 31 Always Spicy Flopper (UnityEngine.CapsuleCollider)
+1796989740.521 11634 10675 23999 I Unity   : Applying external force to: Bot 4 noodleboi (UnityEngine.CapsuleCollider)
+1796989740.538 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-15.0, 257.4, -15.9) vel (-1.4, 0.0, 9.4) grounded True fps 19
+1796989740.575 11634 10675 23999 I Unity   : Applying external force to: Bot 12 notPing (UnityEngine.CapsuleCollider)
+1796989740.641 11634 10675 23999 I Unity   : Applying external force to: Bot 34 Fall Guy 1650 (UnityEngine.CapsuleCollider)
+1796989740.741 11634 10675 23999 I Unity   : Applying external force to: Bot 46 igorRadishTtv (UnityEngine.CapsuleCollider)
+1796989740.750 11634 10675 23999 I Unity   : [race] amateur bot 5 jumps the 4.2 m hole from (-21.2,257.7,5.2), ground there 0° (dive allowed up to 48°), aiming for (-18.5,257.4,7.3)
+1796989740.799 11634 10675 23999 I Unity   : Applying external force to: Bot 17 Fall Guy 9424 (UnityEngine.CapsuleCollider)
+1796989740.867 11634 10675 23999 I Unity   : Applying external force to: Bot 40 espressodepresso (UnityEngine.CapsuleCollider)
+1796989740.883 11634 10675 23999 I Unity   : Applying external force to: Bot 13 Wonky Smoky Mole (UnityEngine.CapsuleCollider)
+1796989740.921 11634 10675 23999 I Unity   : Applying external force to: Bot 45 Fall Guy 6545 (UnityEngine.CapsuleCollider)
+1796989740.986 11634 10675 23999 I Unity   : Applying external force to: Bot 26 Dummy Pickle (UnityEngine.CapsuleCollider)
+1796989740.987 11634 10675 23999 I Unity   : Applying external force to: Bot 19 Gallant Grabbing Zebra (UnityEngine.CapsuleCollider)
+1796989741.128 11634 10675 23999 I Unity   : Applying external force to: Bot 55 paperbag (UnityEngine.CapsuleCollider)
+1796989741.189 11634 10675 23999 I Unity   : Applying external force to: Bot 9 Hungry Spicy Sergeant (UnityEngine.CapsuleCollider)
+1796989741.332 11634 10675 23999 I Unity   : [bots] perf: 60 bot(s), bot brains 3.00 ms per physics step, server ~56 physics steps/s, 0 rays/s, race bots think every 18 steps (big lobby)
+1796989741.438 11634 10675 23999 I Unity   : Applying external force to: Bot 14 Fantastic Teal Yak (UnityEngine.CapsuleCollider)
+1796989741.668 11634 10675 23999 I Unity   : Applying external force to: Bot 28 Epic Teal Bagel (UnityEngine.CapsuleCollider)
+1796989741.762 11634 10675 23999 I Unity   : Applying external force to: Bot 46 igorRadishTtv (UnityEngine.CapsuleCollider)
+1796989741.832 11634 10675 23999 I Unity   : [KudoGraphics] perf (LOW, FallGuy_ChompChomp_01): 19 fps, slowest frame 75 ms, 3.0 physics step(s) a frame, 60 bot(s), 19.3 bot animation(s) stepped a frame; ms a frame: physics-step scripts 15.1, physics 8.7, Update 2.8, animators 0.5, LateUpdate 5.3 (bot animations 3.4), drawing + waiting 21.6
+1796989741.872 11634 10675 23999 I Unity   : Applying external force to: Bot 21 Fall Guy 7609 (UnityEngine.CapsuleCollider)
+1796989741.880 11634 10675 23999 I Unity   : Applying external force to: Bot 31 Always Spicy Flopper (UnityEngine.CapsuleCollider)
+1796989741.977 11634 10675 23999 I Unity   : Applying external force to: Bot 27 tiger_ace (UnityEngine.CapsuleCollider)
+1796989742.024 11634 10675 23999 I Unity   : Applying external force to: Bot 52 Kate_Sloth_84 (UnityEngine.CapsuleCollider)
+1796989742.071 11634 10675 23999 I Unity   : [race] bot 5 1.2 s after its jump is at (-18.9,257.4,6.3), doing 'gate-wait'
+1796989742.195 11634 10675 23999 I Unity   : Applying external force to: Bot 55 paperbag (UnityEngine.CapsuleCollider)
+1796989742.233 11634 10675 23999 I Unity   : Applying external force to: Bot 34 Fall Guy 1650 (UnityEngine.CapsuleCollider)
+1796989742.249 11634 10675 23999 I Unity   : Applying external force to: Bot 8 ToadMo (UnityEngine.CapsuleCollider)
+1796989742.336 11634 10675 23999 I Unity   : Applying external force to: Bot 26 Dummy Pickle (UnityEngine.CapsuleCollider)
+1796989742.336 11634 10675 23999 I Unity   : Applying external force to: Bot 55 paperbag (UnityEngine.CapsuleCollider)
+1796989742.345 11634 10675 23999 I Unity   : Applying external force to: Bot 20 ChloeH98 (UnityEngine.CapsuleCollider)
+1796989742.406 11634 10675 23999 I Unity   : Applying external force to: Bot 57 itsclara3 (UnityEngine.CapsuleCollider)
+1796989742.451 11634 10675 23999 I Unity   : Applying external force to: Bot 33 Cosmic Snowy Princess (UnityEngine.CapsuleCollider)
+1796989742.459 11634 10675 23999 I Unity   : Applying external force to: Bot 24 turbottv97 (UnityEngine.CapsuleCollider)
+1796989742.460 11634 10675 23999 I Unity   : Applying external force to: Bot 52 Kate_Sloth_84 (UnityEngine.CapsuleCollider)
+1796989742.570 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989742.618 11634 10675 23999 I Unity   : Applying external force to: Bot 18 JellyLegs (UnityEngine.CapsuleCollider)
+1796989742.672 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989742.718 11634 10675 23999 I Unity   : Applying external force to: Bot 1 meteorite (UnityEngine.CapsuleCollider)
+1796989742.727 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-12.2, 257.4, 1.2) vel (-2.6, 0.0, 9.1) grounded True fps 19
+1796989742.777 11634 10675 23999 I Unity   : [KudoBeanTest] states: Jump.LiftOff, Movement.Move, Jostle.Active
+1796989742.819 11634 10675 23999 I Unity   : Applying external force to: Bot 5 xXEpicJumperXx (UnityEngine.CapsuleCollider)
+1796989742.819 11634 10675 23999 I Unity   : Applying external force to: Bot 11 Funky Stripy Rhino (UnityEngine.CapsuleCollider)
+1796989742.828 11634 10675 23999 I Unity   : Applying external force to: Bot 10 Undefeated Racing Goober (UnityEngine.CapsuleCollider)
+1796989742.836 11634 10675 23999 I Unity   : Applying external force to: Bot 42 Fall Guy 7798 (UnityEngine.CapsuleCollider)
+1796989742.838 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.InAir, Movement.Move, Jostle.Active
+1796989742.878 11634 10675 23999 I Unity   : Applying external force to: Bot 16 Shiny Crunching Ogre (UnityEngine.CapsuleCollider)
+1796989742.887 11634 10675 23999 I Unity   : Applying external force to: Bot 38 Atomic Wiggly Whale (UnityEngine.CapsuleCollider)
+1796989742.935 11634 10675 23999 I Unity   : Applying external force to: Bot 49 JELLY_42 (UnityEngine.CapsuleCollider)
+1796989743.054 11634 10675 23999 I Unity   : Applying external force to: Bot 23 COMBO_47 (UnityEngine.CapsuleCollider)
+1796989743.055 11634 10675 23999 I Unity   : Applying external force to: Bot 41 Fall Guy 4454 (UnityEngine.CapsuleCollider)
+1796989743.055 11634 10675 23999 I Unity   : Applying external force to: Bot 48 Sporty Turquoise Pumpkin (UnityEngine.CapsuleCollider)
+1796989743.064 11634 10675 23999 I Unity   : Applying external force to: Bot 51 Mellow Cackling Potato (UnityEngine.CapsuleCollider)
+1796989743.072 11634 10675 23999 I Unity   : [KudoBeanTest] states: Dive.Dive
+1796989743.117 11634 10675 23999 I Unity   : Applying external force to: Bot 27 tiger_ace (UnityEngine.CapsuleCollider)
+1796989743.133 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989743.133 11634 10675 23999 I Unity   : Applying external force to: FallGuy (Kudo local) (UnityEngine.CapsuleCollider)
+1796989743.134 11634 10675 23999 I Unity   : [KudoBeanTest] hit 9.4 by 'PB_Moving_Sticks_Dynamic_01 (2)' [----------------GAMEPLAY] layer 8 tag Untagged, rel vel 9.4, impulse/kg 6.5, grounded False -> pin 1.00, tilt 0 | ragdoll heard 10, last 9.4: under 14
+1796989743.178 11634 10675 23999 I Unity   : Applying external force to: Bot 29 Fall Guy 6597 (UnityEngine.CapsuleCollider)
+1796989743.246 11634 10675 23999 I Unity   : Applying external force to: Bot 43 Fall Guy 2634 (UnityEngine.CapsuleCollider)
+1796989743.299 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989743.307 11634 10675 23999 I Unity   : Applying external force to: Bot 3 BurgerKid37 (UnityEngine.CapsuleCollider)
+1796989743.363 11634 10675 23999 I Unity   : Applying external force to: Bot 57 itsclara3 (UnityEngine.CapsuleCollider)
+1796989743.428 11634 10675 23999 I Unity   : [KudoBeanTest] unpinned to 0.00 (tilt 67, vel 16.9, grounded False)
+1796989743.477 11634 10675 23999 I Unity   : Applying external force to: Bot 32 PaoloTheBoba (UnityEngine.CapsuleCollider)
+1796989743.532 11634 10675 23999 I Unity   : Applying external force to: Bot 58 Fall Guy 5289 (UnityEngine.CapsuleCollider)
+1796989743.533 11634 10675 23999 I Unity   : [KudoBeanTest] hit 16.5 by 'Chest' [Bot 4 noodleboi] layer 14 tag Untagged, rel vel 16.5, impulse/kg 2.9, grounded False -> pin 0.00, tilt 74 | ragdoll heard 11, last 16.5 x2.00 -> pin 0.00
+1796989743.567 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989743.584 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 0.70 s, 7.9 m, +0.7 m; ground 9.5 -> air peak 21.4 -> landing 10.3 m/s (run max 9.5); off a 0° slope (default surface: downhill x1.00 up to 45°, slope gravity 0.00)
+1796989743.626 11634 10675 23999 I Unity   : Applying external force to: Bot 18 JellyLegs (UnityEngine.CapsuleCollider)
+1796989743.626 11634 10675 23999 I Unity   : Applying external force to: Bot 33 Cosmic Snowy Princess (UnityEngine.CapsuleCollider)
+1796989743.626 11634 10675 23999 I Unity   : Applying external force to: Bot 4 noodleboi (UnityEngine.CapsuleCollider)
+1796989743.627 11634 10675 23999 I Unity   : Applying external force to: Bot 36 Radiant Flying Chef (UnityEngine.CapsuleCollider)
+1796989743.637 11634 10675 23999 I Unity   : [KudoBeanTest] states: Dive.Land
+1796989743.676 11634 10675 23999 I Unity   : Applying external force to: FallGuy (Kudo local) (UnityEngine.CapsuleCollider)
+1796989743.693 11634 10675 23999 I Unity   : Applying external force to: Bot 25 lara.dumpling (UnityEngine.CapsuleCollider)
+1796989743.693 11634 10675 23999 I Unity   : Applying external force to: Bot 6 Never Pink Robot (UnityEngine.CapsuleCollider)
+1796989743.696 11634 10675 23999 I Unity   : [KudoBeanTest] hit 13.9 by 'COL_Door01_MO' [----------------GAMEPLAY] layer 12 tag Untagged, rel vel 13.9, impulse/kg 12.0, grounded True -> pin 0.00, tilt 84 | ragdoll heard 13, last 13.9: under 14
+1796989743.739 11634 10675 23999 I Unity   : Applying external force to: Bot 53 SlimeHater (UnityEngine.CapsuleCollider)
+1796989743.748 11634 10675 23999 I Unity   : [KudoBeanTest] states: Ragdoll.GetUp
+1796989743.748 11634 10675 23999 I Unity   : [KudoBeanTest] repinned: lowest pin 0.00, most tilt 102 (stumble needs pin <= 0.70 and tilt >= 10, stun tilt > 60)
+1796989743.783 11634 10675 23999 I Unity   : Applying external force to: Bot 5 xXEpicJumperXx (UnityEngine.CapsuleCollider)
+1796989743.791 11634 10675 23999 I Unity   : Applying external force to: Bot 31 Always Spicy Flopper (UnityEngine.CapsuleCollider)
+1796989743.839 11634 10675 23999 I Unity   : Applying external force to: Bot 58 Fall Guy 5289 (UnityEngine.CapsuleCollider)
+1796989743.848 11634 10675 23999 I Unity   : Applying external force to: Bot 27 tiger_ace (UnityEngine.CapsuleCollider)
+1796989743.948 11634 10675 23999 I Unity   : Applying external force to: Bot 7 Fall Guy 5580 (UnityEngine.CapsuleCollider)
+1796989743.948 11634 10675 23999 I Unity   : Applying external force to: Bot 16 Shiny Crunching Ogre (UnityEngine.CapsuleCollider)
+1796989743.964 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989743.966 11634 10675 23999 I Unity   : [KudoBeanTest] hit 8.5 by 'COL_Door01_MO' [----------------GAMEPLAY] layer 12 tag Untagged, rel vel 8.4, impulse/kg 8.5, grounded False -> pin 1.00, tilt 55 | ragdoll heard 14, last 8.5: under 14
+1796989744.019 11634 10675 23999 I Unity   : Applying external force to: Bot 52 Kate_Sloth_84 (UnityEngine.CapsuleCollider)
+1796989744.077 11634 10675 23999 I Unity   : Applying external force to: Bot 23 COMBO_47 (UnityEngine.CapsuleCollider)
+1796989744.120 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989744.121 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989744.180 11634 10675 23999 I Unity   : Applying external force to: Bot 41 Fall Guy 4454 (UnityEngine.CapsuleCollider)
+1796989744.235 11634 10675 23999 I Unity   : Applying external force to: Bot 44 Simply Squeaking Toad (UnityEngine.CapsuleCollider)
+1796989744.294 11634 10675 23999 I Unity   : Applying external force to: Bot 59 Fall Guy 9787 (UnityEngine.CapsuleCollider)
+1796989744.358 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.InAir, Movement.Move, Jostle.Active
+1796989744.401 11634 10675 23999 I Unity   : Applying external force to: Bot 33 Cosmic Snowy Princess (UnityEngine.CapsuleCollider)
+1796989744.402 11634 10675 23999 I Unity   : Applying external force to: Bot 25 lara.dumpling (UnityEngine.CapsuleCollider)
+1796989744.410 11634 10675 23999 I Unity   : Applying external force to: Bot 55 paperbag (UnityEngine.CapsuleCollider)
+1796989744.456 11634 10675 23999 I Unity   : Applying external force to: Bot 29 Fall Guy 6597 (UnityEngine.CapsuleCollider)
+1796989744.465 11634 10675 23999 I Unity   : Applying external force to: Bot 43 Fall Guy 2634 (UnityEngine.CapsuleCollider)
+1796989744.511 11634 10675 23999 I Unity   : Applying external force to: Bot 10 Undefeated Racing Goober (UnityEngine.CapsuleCollider)
+1796989744.519 11634 10675 23999 I Unity   : Applying external force to: Bot 28 Epic Teal Bagel (UnityEngine.CapsuleCollider)
+1796989744.520 11634 10675 23999 I Unity   : [KudoBeanTest] hit 16.5 by 'COL_FloorMain_MO' [----------------ENVIRONMENT] layer 0 tag Untagged, rel vel 16.5, impulse/kg 14.4, grounded True -> pin 0.84, tilt 3 | ragdoll heard 16, last 16.5 x0.25 -> pin 0.84
+1796989744.521 11634 10675 23999 I Unity   : [KudoBeanTest] unpinned to 0.84 (tilt 3, vel 9.5, grounded True)
+1796989744.521 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 0.80 s, 4.7 m, -1.0 m; ground 3.4 -> air peak 9.2 -> landing 9.2 m/s (run max 9.5); off a 0° slope (default surface: downhill x1.00 up to 45°, slope gravity 0.00)
+1796989744.571 11634 10675 23999 I Unity   : Applying external force to: Bot 53 SlimeHater (UnityEngine.CapsuleCollider)
+1796989744.616 11634 10675 23999 I Unity   : Applying external force to: Bot 49 JELLY_42 (UnityEngine.CapsuleCollider)
+1796989744.617 11634 10675 23999 I Unity   : Applying external force to: Bot 32 PaoloTheBoba (UnityEngine.CapsuleCollider)
+1796989744.626 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.LandStagger, Movement.Move
+1796989744.627 11634 10675 23999 I Unity   : [KudoBeanTest] hit 9.3 by 'Bot 21 Fall Guy 7609' layer 9 tag Untagged, rel vel 9.3, impulse/kg 2.4, grounded True -> pin 0.84, tilt 3 | ragdoll heard 18, last 9.3: under 14
+1796989744.680 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.LandStagger, Jump.LiftOff, Movement.Move
+1796989744.781 11634 10675 23999 I Unity   : Applying external force to: Bot 25 lara.dumpling (UnityEngine.CapsuleCollider)
+1796989744.838 11634 10675 23999 I Unity   : Applying external force to: Bot 37 Fierce Bronze Moose (UnityEngine.CapsuleCollider)
+1796989744.943 11634 10675 23999 I Unity   : [KudoBeanTest] states: Jump.LiftOff, Movement.Move, Jostle.Active
+1796989744.943 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-17.4, 259.6, 14.6) vel (0.7, 1.0, 9.3) grounded False fps 18
+1796989744.998 11634 10675 23999 I Unity   : Applying external force to: Bot 6 Never Pink Robot (UnityEngine.CapsuleCollider)
+1796989744.998 11634 10675 23999 I Unity   : Applying external force to: Bot 52 Kate_Sloth_84 (UnityEngine.CapsuleCollider)
+1796989744.999 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.InAir, Movement.Move, Jostle.Active
+1796989744.999 11634 10675 23999 I Unity   : [KudoBeanTest] repinned: lowest pin 0.84, most tilt 7 (stumble needs pin <= 0.70 and tilt >= 10, stun tilt > 60)
+1796989745.312 11634 10675 23999 I Unity   : [KudoBeanTest] hit 16.8 by 'COL_FloorMain_MO' [----------------ENVIRONMENT] layer 0 tag Untagged, rel vel 16.8, impulse/kg 14.8, grounded True -> pin 0.86, tilt 1 | ragdoll heard 19, last 16.8 x0.21 -> pin 0.86
+1796989745.313 11634 10675 23999 I Unity   : [KudoBeanTest] unpinned to 0.86 (tilt 1, vel 9.5, grounded True)
+1796989745.313 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 0.60 s, 5.5 m, -0.5 m; ground 8.2 -> air peak 9.5 -> landing 9.4 m/s (run max 9.5); off a 0° slope (default surface: downhill x1.00 up to 45°, slope gravity 0.00)
+1796989745.343 11634 10675 23999 I Unity   : [bots] bot 59 grabs 'Bot 42 Fall Guy 7798' 0.3 m away
+1796989745.355 11634 10675 23999 I Unity   : Applying external force to: Bot 28 Epic Teal Bagel (UnityEngine.CapsuleCollider)
+1796989745.359 11634 10675 23999 I Unity   : [race] amateur bot 57 jumps the 4.2 m hole from (-21.3,257.4,37.1), ground there 0° (dive allowed up to 48°), aiming for (-18.5,257.4,40.3)
+1796989745.413 11634 10675 23999 I Unity   : [KudoBeanTest] states: Air.LandStagger, Movement.Move
+1796989745.508 11634 10675 23999 I Unity   : [bots] bot 49 grabs 'Bot 49 JELLY_42' 0.7 m away
+1796989745.521 11634 10675 23999 I Unity   : [KudoBeanTest] hop: 0.15 s after landing 9.2 m/s on a 0° slope
+1796989745.563 11634 10675 23999 I Unity   : Applying external force to: Bot 25 lara.dumpling (UnityEngine.CapsuleCollider)
+1796989745.671 11634 10675 23999 I Unity   : [KudoBeanTest] repinned: lowest pin 0.86, most tilt 2 (stumble needs pin <= 0.70 and tilt >= 10, stun tilt > 60)
+1796989745.699 11634 10675 23999 I Unity   : [bots] bot 2 grabs 'Bot 42 Fall Guy 7798' 0.9 m away
+1796989745.704 11634 10675 23999 I Unity   : Applying external force to: Bot 37 Fierce Bronze Moose (UnityEngine.CapsuleCollider)
+1796989745.713 11634 10675 23999 I Unity   : Applying external force to: Bot 6 Never Pink Robot (UnityEngine.CapsuleCollider)
+1796989745.722 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989745.769 11634 10675 23999 I Unity   : Applying external force to: Bot 58 Fall Guy 5289 (UnityEngine.CapsuleCollider)
+1796989745.769 11634 10675 23999 I Unity   : Applying external force to: Bot 8 ToadMo (UnityEngine.CapsuleCollider)
+1796989745.981 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989746.031 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989746.086 11634 10675 23999 I Unity   : [KudoBeanTest] states: Idle.Idle, Jostle.Active
+1796989746.238 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989746.333 11634 10675 23999 I Unity   : [bots] perf: 60 bot(s), bot brains 3.02 ms per physics step, server ~56 physics steps/s, 0 rays/s, race bots think every 18 steps (big lobby)
+1796989746.338 11634 10675 23999 I Unity   : Applying external force to: Bot 30 Fall Guy 8767 (UnityEngine.CapsuleCollider)
+1796989746.377 11634 10675 23999 I Unity   : Applying external force to: Bot 3 BurgerKid37 (UnityEngine.CapsuleCollider)
+1796989746.377 11634 10675 23999 I Unity   : Applying external force to: Bot 40 espressodepresso (UnityEngine.CapsuleCollider)
+1796989746.433 11634 10675 23999 I Unity   : Applying external force to: Bot 50 Fall Guy 4628 (UnityEngine.CapsuleCollider)
+1796989746.451 11634 10675 23999 I Unity   : Applying external force to: Bot 17 Fall Guy 9424 (UnityEngine.CapsuleCollider)
+1796989746.598 11634 10675 23999 I Unity   : Applying external force to: Bot 47 Fall Guy 8737 (UnityEngine.CapsuleCollider)
+1796989746.634 11634 10675 23999 I Unity   : [race] bot 57 1.2 s after its jump is at (-24.6,257.8,39.8), doing 'stunned'
+1796989746.638 11634 10675 23999 I Unity   : Applying external force to: Bot 34 Fall Guy 1650 (UnityEngine.CapsuleCollider)
+1796989746.688 11634 10675 23999 I Unity   : Applying external force to: Bot 37 Fierce Bronze Moose (UnityEngine.CapsuleCollider)
+1796989746.750 11634 10675 23999 I Unity   : Applying external force to: Bot 22 Fall Guy 3187 (UnityEngine.CapsuleCollider)
+1796989747.061 11634 10675 23999 I Unity   : Applying external force to: Bot 39 Cosmic Misty Bean (UnityEngine.CapsuleCollider)
+1796989747.068 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-18.3, 257.4, 25.9) vel (7.7, 0.0, -1.4) grounded True fps 19
+1796989747.144 11634 10675 23999 I Unity   : Applying external force to: Bot 13 Wonky Smoky Mole (UnityEngine.CapsuleCollider)
+1796989747.218 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989747.219 11634 10675 23999 I Unity   : Applying external force to: Bot 45 Fall Guy 6545 (UnityEngine.CapsuleCollider)
+1796989747.320 11634 10675 23999 I Unity   : Applying external force to: Bot 19 Gallant Grabbing Zebra (UnityEngine.CapsuleCollider)
+1796989747.368 11634 10675 23999 I Unity   : Applying external force to: Bot 56 ZoomBean (UnityEngine.CapsuleCollider)
+1796989747.369 11634 10675 23999 I Unity   : Applying external force to: Bot 9 Hungry Spicy Sergeant (UnityEngine.CapsuleCollider)
+1796989747.407 11634 10675 23999 I Unity   : [race] 17 s: 60 bot(s), 0 finished (pro 0/0, amateur 0/30, noob 0/30), 274 hit(s) so far; run 32 stunned 2 dawdle 3 gate-run 4 gate-wait 7 gate-go 10 gate-time 2; still to go: leader 306, middle 341, last 367
+1796989747.720 11634 10675 23999 I Unity   : Applying external force to: Bot 3 BurgerKid37 (UnityEngine.CapsuleCollider)
+1796989747.768 11634 10675 23999 I Unity   : Applying external force to: Bot 22 Fall Guy 3187 (UnityEngine.CapsuleCollider)
+1796989747.776 11634 10675 23999 I Unity   : Applying external force to: Bot 35 COOKIE_21 (UnityEngine.CapsuleCollider)
+1796989747.840 11634 10675 23999 I Unity   : [KudoBeanTest] states: PlayerGrab.Active, Movement.Move
+1796989747.886 11634 10675 23999 I Unity   : Applying external force to: Bot 23 COMBO_47 (UnityEngine.CapsuleCollider)
+1796989748.238 11634 10675 23999 I Unity   : Applying external force to: Bot 35 COOKIE_21 (UnityEngine.CapsuleCollider)
+1796989748.285 11634 10675 23999 I Unity   : Applying external force to: Bot 19 Gallant Grabbing Zebra (UnityEngine.CapsuleCollider)
+1796989748.484 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989748.492 11634 10675 23999 I Unity   : Applying external force to: Bot 23 COMBO_47 (UnityEngine.CapsuleCollider)
+1796989748.593 11634 10675 23999 I Unity   : Applying external force to: Bot 32 PaoloTheBoba (UnityEngine.CapsuleCollider)
+1796989748.595 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989748.693 11634 10675 23999 I Unity   : Applying external force to: Bot 27 tiger_ace (UnityEngine.CapsuleCollider)
+1796989748.796 11634 10675 23999 I Unity   : Applying external force to: Bot 11 Funky Stripy Rhino (UnityEngine.CapsuleCollider)
+1796989748.796 11634 10675 23999 I Unity   : Applying external force to: Bot 4 noodleboi (UnityEngine.CapsuleCollider)
+1796989748.805 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989748.914 11634 10675 23999 I Unity   : Applying external force to: Bot 31 Always Spicy Flopper (UnityEngine.CapsuleCollider)
+1796989748.947 11634 10675 23999 I Unity   : Applying external force to: Bot 27 tiger_ace (UnityEngine.CapsuleCollider)
+1796989749.005 11634 10675 23999 I Unity   : Applying external force to: Bot 43 Fall Guy 2634 (UnityEngine.CapsuleCollider)
+1796989749.015 11634 10675 23999 I Unity   : [KudoBeanTest] states: Idle.Idle, Jostle.Active
+1796989749.116 11634 10675 23999 I Unity   : Applying external force to: Bot 29 Fall Guy 6597 (UnityEngine.CapsuleCollider)
+1796989749.160 11634 10675 23999 I Unity   : Applying external force to: Bot 57 itsclara3 (UnityEngine.CapsuleCollider)
+1796989749.161 11634 10675 23999 I Unity   : Applying external force to: Bot 16 Shiny Crunching Ogre (UnityEngine.CapsuleCollider)
+1796989749.171 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-13.8, 257.4, 24.1) vel (-2.1, 0.0, 1.2) grounded True fps 20
+1796989749.221 11634 10675 23999 I Unity   : Applying external force to: Bot 9 Hungry Spicy Sergeant (UnityEngine.CapsuleCollider)
+1796989749.221 11634 10675 23999 I Unity   : Applying external force to: Bot 14 Fantastic Teal Yak (UnityEngine.CapsuleCollider)
+1796989749.356 11634 10675 23999 I Unity   : Applying external force to: Bot 36 Radiant Flying Chef (UnityEngine.CapsuleCollider)
+1796989749.416 11634 10675 23999 I Unity   : Applying external force to: Bot 8 ToadMo (UnityEngine.CapsuleCollider)
+1796989749.462 11634 10675 23999 I Unity   : Applying external force to: Bot 32 PaoloTheBoba (UnityEngine.CapsuleCollider)
+1796989749.525 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989749.578 11634 10675 23999 I Unity   : Applying external force to: Bot 4 noodleboi (UnityEngine.CapsuleCollider)
+1796989749.663 11634 10675 23999 I Unity   : Applying external force to: Bot 11 Funky Stripy Rhino (UnityEngine.CapsuleCollider)
+1796989749.717 11634 10675 23999 I Unity   : Applying external force to: Bot 48 Sporty Turquoise Pumpkin (UnityEngine.CapsuleCollider)
+1796989749.726 11634 10675 23999 I Unity   : Applying external force to: Bot 38 Atomic Wiggly Whale (UnityEngine.CapsuleCollider)
+1796989749.769 11634 10675 23999 I Unity   : Applying external force to: Bot 44 Simply Squeaking Toad (UnityEngine.CapsuleCollider)
+1796989749.828 11634 10675 23999 I Unity   : Applying external force to: Bot 43 Fall Guy 2634 (UnityEngine.CapsuleCollider)
+1796989749.872 11634 10675 23999 I Unity   : Applying external force to: Bot 11 Funky Stripy Rhino (UnityEngine.CapsuleCollider)
+1796989749.932 11634 10675 23999 I Unity   : Applying external force to: Bot 43 Fall Guy 2634 (UnityEngine.CapsuleCollider)
+1796989749.978 11634 10675 23999 I Unity   : Applying external force to: Bot 55 paperbag (UnityEngine.CapsuleCollider)
+1796989749.979 11634 10675 23999 I Unity   : Applying external force to: Bot 33 Cosmic Snowy Princess (UnityEngine.CapsuleCollider)
+1796989750.090 11634 10675 23999 I Unity   : Applying external force to: Bot 32 PaoloTheBoba (UnityEngine.CapsuleCollider)
+1796989750.146 11634 10675 23999 I Unity   : [bots] bot 18 grabs 'Bot 13 Wonky Smoky Mole' 0.8 m away
+1796989750.255 11634 10675 23999 I Unity   : Applying external force to: Bot 58 Fall Guy 5289 (UnityEngine.CapsuleCollider)
+1796989750.314 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move
+1796989750.566 11634 10675 23999 I Unity   : Applying external force to: Bot 25 lara.dumpling (UnityEngine.CapsuleCollider)
+1796989750.574 11634 10675 23999 I Unity   : Applying external force to: Bot 55 paperbag (UnityEngine.CapsuleCollider)
+1796989750.741 11634 10675 23999 I Unity   : Applying external force to: Bot 43 Fall Guy 2634 (UnityEngine.CapsuleCollider)
+1796989750.856 11634 10675 23999 I Unity   : Applying external force to: Bot 15 Silly Sliding Jester (UnityEngine.CapsuleCollider)
+1796989750.864 11634 10675 23999 I Unity   : Applying external force to: Bot 1 meteorite (UnityEngine.CapsuleCollider)
+1796989750.902 11634 10675 23999 I Unity   : Applying external force to: Bot 21 Fall Guy 7609 (UnityEngine.CapsuleCollider)
+1796989750.910 11634 10675 23999 I Unity   : Applying external force to: Bot 57 itsclara3 (UnityEngine.CapsuleCollider)
+1796989750.962 11634 10675 23999 I Unity   : Applying external force to: Bot 42 Fall Guy 7798 (UnityEngine.CapsuleCollider)
+1796989751.070 11634 10675 23999 I Unity   : Applying external force to: Bot 37 Fierce Bronze Moose (UnityEngine.CapsuleCollider)
+1796989751.072 11634 10675 23999 I Unity   : Applying external force to: Bot 44 Simply Squeaking Toad (UnityEngine.CapsuleCollider)
+1796989751.080 11634 10675 23999 I Unity   : Applying external force to: Bot 38 Atomic Wiggly Whale (UnityEngine.CapsuleCollider)
+1796989751.080 11634 10675 23999 I Unity   : Applying external force to: Bot 28 Epic Teal Bagel (UnityEngine.CapsuleCollider)
+1796989751.088 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989751.136 11634 10675 23999 I Unity   : Applying external force to: Bot 30 Fall Guy 8767 (UnityEngine.CapsuleCollider)
+1796989751.193 11634 10675 23999 I Unity   : Applying external force to: Bot 28 Epic Teal Bagel (UnityEngine.CapsuleCollider)
+1796989751.345 11634 10675 23999 I Unity   : [bots] perf: 60 bot(s), bot brains 3.10 ms per physics step, server ~56 physics steps/s, 0 rays/s, race bots think every 18 steps (big lobby)
+1796989751.365 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-12.2, 257.4, 34.6) vel (8.8, 0.0, 3.5) grounded True fps 19
+1796989751.415 11634 10675 23999 I Unity   : Applying external force to: Bot 44 Simply Squeaking Toad (UnityEngine.CapsuleCollider)
+1796989751.510 11634 10675 23999 I Unity   : Applying external force to: Bot 26 Dummy Pickle (UnityEngine.CapsuleCollider)
+1796989751.573 11634 10675 23999 I Unity   : [KudoBeanTest] states: Idle.Idle, Jostle.Active
+1796989751.707 11634 10675 23999 I Unity   : Applying external force to: Bot 34 Fall Guy 1650 (UnityEngine.CapsuleCollider)
+1796989751.829 11634 10675 23999 I Unity   : [KudoGraphics] perf (LOW, FallGuy_ChompChomp_01): 19 fps, slowest frame 64 ms, 3.0 physics step(s) a frame, 60 bot(s), 18.0 bot animation(s) stepped a frame; ms a frame: physics-step scripts 15.1, physics 8.9, Update 2.6, animators 0.5, LateUpdate 5.1 (bot animations 3.3), drawing + waiting 20.7
+1796989751.918 11634 10675 23999 I Unity   : Applying external force to: Bot 28 Epic Teal Bagel (UnityEngine.CapsuleCollider)
+1796989751.956 11634 10675 23999 I Unity   : Applying external force to: Bot 11 Funky Stripy Rhino (UnityEngine.CapsuleCollider)
+1796989751.956 11634 10675 23999 I Unity   : Applying external force to: Bot 8 ToadMo (UnityEngine.CapsuleCollider)
+1796989751.970 11634 10675 23999 I Unity   : [bots] bot 6 grabs 'Bot 18 JellyLegs' 0.5 m away
+1796989752.012 11634 10675 23999 I Unity   : Applying external force to: Bot 38 Atomic Wiggly Whale (UnityEngine.CapsuleCollider)
+1796989752.232 11634 10675 23999 I Unity   : Applying external force to: Bot 59 Fall Guy 9787 (UnityEngine.CapsuleCollider)
+1796989752.284 11634 10675 23999 I Unity   : Applying external force to: Bot 42 Fall Guy 7798 (UnityEngine.CapsuleCollider)
+1796989752.285 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989752.333 11634 10675 23999 I Unity   : Applying external force to: Bot 30 Fall Guy 8767 (UnityEngine.CapsuleCollider)
+1796989752.378 11634 10675 23999 I Unity   : Applying external force to: Bot 34 Fall Guy 1650 (UnityEngine.CapsuleCollider)
+1796989752.388 11634 10675 23999 I Unity   : Applying external force to: Bot 26 Dummy Pickle (UnityEngine.CapsuleCollider)
+1796989752.396 11634 10675 23999 I Unity   : [KudoBeanTest] states: Idle.Idle, Jostle.Active
+1796989752.447 11634 10675 23999 I Unity   : [KudoBeanTest] states: Movement.Move, Jostle.Active
+1796989752.481 11634 10675 23999 I Unity   : Applying external force to: Bot 35 COOKIE_21 (UnityEngine.CapsuleCollider)
+1796989752.599 11634 10675 23999 I Unity   : [KudoBeanTest] states: Idle.Idle, Jostle.Active
+1796989752.732 11634 10675 23999 I Unity   : Applying external force to: Bot 39 Cosmic Misty Bean (UnityEngine.CapsuleCollider)
+1796989752.742 11634 10675 23999 I Unity   : Applying external force to: Bot 33 Cosmic Snowy Princess (UnityEngine.CapsuleCollider)
+1796989752.750 11634 10675 23999 I Unity   : Applying external force to: Bot 45 Fall Guy 6545 (UnityEngine.CapsuleCollider)
+1796989752.988 11634 10675 23999 I Unity   : Applying external force to: Bot 31 Always Spicy Flopper (UnityEngine.CapsuleCollider)
+1796989753.056 11634 10675 23999 I Unity   : Applying external force to: Bot 13 Wonky Smoky Mole (UnityEngine.CapsuleCollider)
+1796989753.102 11634 10675 23999 I Unity   : Applying external force to: Bot 17 Fall Guy 9424 (UnityEngine.CapsuleCollider)
+1796989753.103 11634 10675 23999 I Unity   : Applying external force to: Bot 23 COMBO_47 (UnityEngine.CapsuleCollider)
+1796989753.161 11634 10675 23999 I Unity   : Applying external force to: Bot 39 Cosmic Misty Bean (UnityEngine.CapsuleCollider)
+1796989753.259 11634 10675 23999 I Unity   : Applying external force to: Bot 53 SlimeHater (UnityEngine.CapsuleCollider)
+1796989753.267 11634 10675 23999 I Unity   : Applying external force to: Bot 39 Cosmic Misty Bean (UnityEngine.CapsuleCollider)
+1796989753.312 11634 10675 23999 I Unity   : Applying external force to: Bot 10 Undefeated Racing Goober (UnityEngine.CapsuleCollider)
+1796989753.376 11634 10675 23999 I Unity   : Applying external force to: Bot 24 turbottv97 (UnityEngine.CapsuleCollider)
+1796989753.459 11634 10675 23999 I Unity   : Applying external force to: Bot 59 Fall Guy 9787 (UnityEngine.CapsuleCollider)
+1796989753.469 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-8.5, 257.4, 36.1) vel (0.0, 0.0, 0.0) grounded True fps 19
+1796989753.501 11634 10675 23999 I Unity   : Applying external force to: Bot 18 JellyLegs (UnityEngine.CapsuleCollider)
+1796989753.501 11634 10675 23999 I Unity   : Applying external force to: Bot 40 espressodepresso (UnityEngine.CapsuleCollider)
+1796989753.510 11634 10675 23999 I Unity   : Applying external force to: Bot 24 turbottv97 (UnityEngine.CapsuleCollider)
+1796989753.519 11634 10675 23999 I Unity   : Applying external force to: Bot 5 xXEpicJumperXx (UnityEngine.CapsuleCollider)
+1796989753.567 11634 10675 23999 I Unity   : Applying external force to: Bot 41 Fall Guy 4454 (UnityEngine.CapsuleCollider)
+1796989753.575 11634 10675 23999 I Unity   : Applying external force to: Bot 30 Fall Guy 8767 (UnityEngine.CapsuleCollider)
+1796989753.726 11634 10675 23999 I Unity   : Applying external force to: Bot 3 BurgerKid37 (UnityEngine.CapsuleCollider)
+1796989753.762 11634 10675 23999 I Unity   : Applying external force to: Bot 28 Epic Teal Bagel (UnityEngine.CapsuleCollider)
+1796989753.880 11634 10675 23999 I Unity   : Applying external force to: Bot 54 ClaraF31 (UnityEngine.CapsuleCollider)
+1796989753.924 11634 10675 23999 I Unity   : Applying external force to: Bot 51 Mellow Cackling Potato (UnityEngine.CapsuleCollider)
+1796989753.967 11634 10675 23999 I Unity   : Applying external force to: Bot 27 tiger_ace (UnityEngine.CapsuleCollider)
+1796989753.977 11634 10675 23999 I Unity   : Applying external force to: Bot 22 Fall Guy 3187 (UnityEngine.CapsuleCollider)
+1796989754.018 11634 10675 23999 I Unity   : Applying external force to: Bot 5 xXEpicJumperXx (UnityEngine.CapsuleCollider)
+1796989754.084 11634 10675 23999 I Unity   : Applying external force to: Bot 19 Gallant Grabbing Zebra (UnityEngine.CapsuleCollider)
+1796989754.122 11634 10675 23999 I Unity   : Applying external force to: Bot 17 Fall Guy 9424 (UnityEngine.CapsuleCollider)
+1796989754.384 11634 10675 23999 I Unity   : [bots] bot 10 grabs 'Bot 57 itsclara3' 0.8 m away
+1796989754.604 11634 10675 23999 I Unity   : [KudoBeanTest] states: Idle.Idle
+1796989754.785 11634 10675 23999 I Unity   : [bots] bot 60 grabs 'Bot 23 COMBO_47' 0.2 m away
+1796989754.806 11634 10675 23999 I Unity   : Applying external force to: Bot 35 COOKIE_21 (UnityEngine.CapsuleCollider)
+1796989754.890 11634 10675 23999 I Unity   : Applying external force to: Bot 33 Cosmic Snowy Princess (UnityEngine.CapsuleCollider)
+1796989754.940 11634 10675 23999 I Unity   : Applying external force to: Bot 16 Shiny Crunching Ogre (UnityEngine.CapsuleCollider)
+1796989755.063 11634 10675 23999 I Unity   : Applying external force to: Bot 58 Fall Guy 5289 (UnityEngine.CapsuleCollider)
+1796989755.189 11634 10675 23999 I Unity   : Applying external force to: Bot 56 ZoomBean (UnityEngine.CapsuleCollider)
+1796989755.299 11634 10675 23999 I Unity   : Applying external force to: Bot 45 Fall Guy 6545 (UnityEngine.CapsuleCollider)
+1796989755.303 11634 10675 23999 I Unity   : [bots] bot 12 grabs 'Bot 42 Fall Guy 7798' 0.3 m away
+1796989755.309 11634 10675 23999 I Unity   : Applying external force to: Bot 51 Mellow Cackling Potato (UnityEngine.CapsuleCollider)
+1796989755.351 11634 10675 23999 I Unity   : Applying external force to: Bot 35 COOKIE_21 (UnityEngine.CapsuleCollider)
+1796989755.367 11634 10675 23999 I Unity   : Applying external force to: Bot 13 Wonky Smoky Mole (UnityEngine.CapsuleCollider)
+1796989755.368 11634 10675 23999 I Unity   : Applying external force to: Bot 43 Fall Guy 2634 (UnityEngine.CapsuleCollider)
+1796989755.462 11634 10675 23999 I Unity   : Applying external force to: Bot 48 Sporty Turquoise Pumpkin (UnityEngine.CapsuleCollider)
+1796989755.462 11634 10675 23999 I Unity   : Applying external force to: Bot 35 COOKIE_21 (UnityEngine.CapsuleCollider)
+1796989755.519 11634 10675 23999 I Unity   : Applying external force to: Bot 49 JELLY_42 (UnityEngine.CapsuleCollider)
+1796989755.519 11634 10675 23999 I Unity   : Applying external force to: Bot 2 TaterPerson3 (UnityEngine.CapsuleCollider)
+1796989755.520 11634 10675 23999 I Unity   : Applying external force to: Bot 37 Fierce Bronze Moose (UnityEngine.CapsuleCollider)
+1796989755.569 11634 10675 23999 I Unity   : Applying external force to: Bot 4 noodleboi (UnityEngine.CapsuleCollider)
+1796989755.570 11634 10675 23999 I Unity   : [KudoBeanTest] pos (-8.5, 257.4, 36.1) vel (0.0, 0.0, 0.0) grounded True fps 20
